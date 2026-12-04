@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://www.open-epg.com/files/spain.xml.gz,https://www.open-epg.com/files/mexico.xml.gz" tvg-shift="0" refresh="3600"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://www.open-epg.com/files/spain.xml.gz" tvg-shift="0" refresh="3600"
 #EXTVLCOPT:network-caching=1000
 #EXTGRP: group-title=" ELCANO [MÁXIMA CALIDAD]" group-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png"
 # ==========================================
@@ -8,40 +8,28 @@
 http://192.168.66.98:8080/ace/getstream?id=95a4c66f2f7c7c3a39006d04ad8fa77109696e97
 #EXTINF:-1 tvg-name="M+ 0 1080P **" tvg-id="Movistar Plus HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Movistar%20Plus.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ 0 1080P **
 http://192.168.66.98:8080/ace/getstream?id=e2f42b1da3fc742b95d3302b01c23917aa04ca29
-#EXTINF:-1 tvg-name="M+ LALIGA 1080P *" tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 1080P *
-http://192.168.66.98:8080/ace/getstream?id=882fd5082c2848801d964b76174c8bfdc571e6f5
 #EXTINF:-1 tvg-name="M+ LALIGA 1080P **" tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 1080P **
 http://192.168.66.98:8080/ace/getstream?id=64c8942cc3a7d51ca21ae219887336cd3c43f083
 #EXTINF:-1 tvg-name="M+ LALIGA 1080P **" tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 1080P **
-http://192.168.66.98:8080/ace/getstream?id=cb2d111a304bb5a1b9770e9f331148155045717d
-#EXTINF:-1 tvg-name="M+ LALIGA 1080P **" tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 1080P **
 http://192.168.66.98:8080/ace/getstream?id=faff1685aede16cf4347e3071f5b9d2d78e2b983
+#EXTINF:-1 tvg-name="M+ LALIGA 1080P **" tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 1080P **
+http://192.168.66.98:8080/ace/getstream?id=cb2d111a304bb5a1b9770e9f331148155045717d
 #EXTINF:-1 tvg-name="M+ LALIGA *" tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA *
 http://192.168.66.98:8080/ace/getstream?id=e80fc6192b49b080d9cc87f3f448dcb408a4c6e6
-#EXTINF:-1 tvg-name="M+ LALIGA *" tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA *
-http://192.168.66.98:8080/ace/getstream?id=00974653d1d8c432ef1fa0ef93b63519231faa3f
 #EXTINF:-1 tvg-name="M+ LALIGA **" tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA **
 http://192.168.66.98:8080/ace/getstream?id=e2e77a9286f288041a9e981b6524b655723897ec
+#EXTINF:-1 tvg-name="M+ LALIGA 2 1080P *" tvg-id="M+ LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 2 1080P *
+http://192.168.66.98:8080/ace/getstream?id=31f112e4cb9900acb4d535c385a12b25d7257531
 #EXTINF:-1 tvg-name="M+ LALIGA 2 1080P **" tvg-id="M+ LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 2 1080P **
 http://192.168.66.98:8080/ace/getstream?id=e240473411c361c678dc7819e14ed83c5744e126
-#EXTINF:-1 tvg-name="M+ LALIGA 2 **" tvg-id="M+ LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 2 **
-http://192.168.66.98:8080/ace/getstream?id=8dceab4ee9766b51a0e8342ea90d9adf4243e0a8
-#EXTINF:-1 tvg-name="M+ LALIGA 3 1080P *" tvg-id="M+ LaLiga 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 3 1080P *
-http://192.168.66.98:8080/ace/getstream?id=01c53c601b9a05cdfd7c1923548969e5e6e64187
 #EXTINF:-1 tvg-name="M+ LALIGA 3 1080P **" tvg-id="M+ LaLiga 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 3 1080P **
 http://192.168.66.98:8080/ace/getstream?id=80b709f5e05048a157b7aa2f8a5e24ce2f93ce55
-#EXTINF:-1 tvg-name="M+ LALIGA 3 *" tvg-id="M+ LaLiga 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 3 *
-http://192.168.66.98:8080/ace/getstream?id=dcd57d0d844f62c749a7532026b24e73b4e07d27
 #EXTINF:-1 tvg-name="M+ LALIGA 3 **" tvg-id="M+ LaLiga 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 3 **
 http://192.168.66.98:8080/ace/getstream?id=233e6e8d2b70bcab7796dccbdcb03aca27bcebd2
-#EXTINF:-1 tvg-name="M+ LALIGA 4 1080P *" tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%204.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 4 1080P *
-http://192.168.66.98:8080/ace/getstream?id=7fb2b63c9fe47472f88a7f510a21944f4bdf3ee1
 #EXTINF:-1 tvg-name="M+ LALIGA 4 **" tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%204.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LALIGA 4 **
 http://192.168.66.98:8080/ace/getstream?id=666bbd6900481911a6d85233d46f6a895139fa32
 #EXTINF:-1 tvg-name="DAZN LALIGA 1080P *" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN LALIGA 1080P *
 http://192.168.66.98:8080/ace/getstream?id=330f62a0032b8fa6de9c4ff10ec307f3c9a64bba
-#EXTINF:-1 tvg-name="DAZN LALIGA 1080P **" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN LALIGA 1080P **
-http://192.168.66.98:8080/ace/getstream?id=5c87726b0b5be4e6747fc8018b6e3597ed6ab320
 #EXTINF:-1 tvg-name="DAZN LALIGA 1080P **" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN LALIGA 1080P **
 http://192.168.66.98:8080/ace/getstream?id=fb3b18df795712466fb645236c32f0d96457da8a
 #EXTINF:-1 tvg-name="DAZN LALIGA 1080P **" tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN LALIGA 1080P **
@@ -52,28 +40,20 @@ http://192.168.66.98:8080/ace/getstream?id=474c09e3e2f551d97b6da4f08ba903799cf7e
 http://192.168.66.98:8080/ace/getstream?id=ddbaea5fa3e707d2bd3f94b1dca30c1130f86783
 #EXTINF:-1 tvg-name="DAZN LALIGA 2 1080P *" tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN LALIGA 2 1080P *
 http://192.168.66.98:8080/ace/getstream?id=45a8bd4bb13fa5951ad60a18f0ef31002821ea2d
-#EXTINF:-1 tvg-name="DAZN LALIGA 2 *" tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN LALIGA 2 *
-http://192.168.66.98:8080/ace/getstream?id=174c9ecf57ee009eb21fbece19a5aeabda77033d
-#EXTINF:-1 tvg-name="DAZN LALIGA 2 **" tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN LALIGA 2 **
-http://192.168.66.98:8080/ace/getstream?id=df07ae680b4abefc8ecb9fe17dbdf686fbf7144d
-#EXTINF:-1 tvg-name="DAZN LALIGA 4 1080P **" tvg-id="DAZN LaLiga 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga%204.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN LALIGA 4 1080P **
-http://192.168.66.98:8080/ace/getstream?id=24dea464b19876adb6a836964e1b86de5d376067
-#EXTINF:-1 tvg-name="SKY SPORTS LALIGA 1080P *" tvg-id="SkySports16.mx" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBCa6SydXxbOh3qbRLTAWW6FOnRo5nXa9kw&s" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",SKY SPORTS LALIGA 1080P *
-http://192.168.66.98:8080/ace/getstream?id=c3d5194c79b869262d3eb62f8f9fcea1f567cd6a
-#EXTINF:-1 tvg-name="SKY SPORTS LALIGA 1080P **" tvg-id="SKY Sports LaLiga" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBCa6SydXxbOh3qbRLTAWW6FOnRo5nXa9kw&s" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",SKY SPORTS LALIGA 1080P **
-http://192.168.66.98:8080/ace/getstream?id=6feb1c417a2b6c538245bb28f9985c4e49214c37
-#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 1080P **" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 1080P **
-http://192.168.66.98:8080/ace/getstream?id=d5de19e63a3a302fa47eb4b1b9ff99ec9e623a3b
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 1080P *" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 1080P *
+http://192.168.66.98:8080/ace/getstream?id=1f0de44e02a173e86e17123f9cd162561f3227dd
 #EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 1080P **" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 1080P **
 http://192.168.66.98:8080/ace/getstream?id=f95fc7fd20d9e5f819f051041fe47fe45377ca12
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 1080P **" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 1080P **
+http://192.168.66.98:8080/ace/getstream?id=d5de19e63a3a302fa47eb4b1b9ff99ec9e623a3b
 #EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES *" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES *
 http://192.168.66.98:8080/ace/getstream?id=840056c618948600fc5ea470609e83e3576044c0
-#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES **" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES **
-http://192.168.66.98:8080/ace/getstream?id=35814b6138a84fe39db4d25a9c953694059fca69
 #EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 2 1080P *" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 2 1080P *
 http://192.168.66.98:8080/ace/getstream?id=ac48e2c2212e9e8a5b9030cc1f915f4ec1d5e7ab
 #EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 2 1080P **" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 2 1080P **
 http://192.168.66.98:8080/ace/getstream?id=b4c767a5c821cb0047b9a03beda901f9d7845e7a
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 2 *" tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 2 *
+http://192.168.66.98:8080/ace/getstream?id=98dbce760b7cc6eb2dbfb31a379e5debcaaf93f7
 #EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 1080P *" tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 3 1080P *
 http://192.168.66.98:8080/ace/getstream?id=0d3b6e429a6cd0f4ef6fa6b74537d2adc40bf313
 #EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 1080P **" tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 3 1080P **
@@ -84,14 +64,10 @@ http://192.168.66.98:8080/ace/getstream?id=1e715fd8da07c5b6bb3ee809eec545e614593
 http://192.168.66.98:8080/ace/getstream?id=ea26d8845fa41d496d77deae10a1c95c7606b52a
 #EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 4 1080P **" tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 4 1080P **
 http://192.168.66.98:8080/ace/getstream?id=1233d61ce006cd4e9afb2420ae97b17b4b3a3516
-#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 4 **" tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 4 **
-http://192.168.66.98:8080/ace/getstream?id=d50ff23503cd5f7a87f8145e63fc1c549ab637b5
 #EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 6 1080P **" tvg-id="M+ Liga de Campeones 6" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%206.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 6 1080P **
 http://192.168.66.98:8080/ace/getstream?id=3f6772c8cb0933675eaeb9081562a5e78920d05e
 #EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 8 1080P **" tvg-id="M+ Liga de Campeones 8" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%208.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 8 1080P **
 http://192.168.66.98:8080/ace/getstream?id=0de12b65b79874e9519a703fb1b580fabec3653e
-#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 9 1080P **" tvg-id="M+ Liga de Campeones 9" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%209.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ LIGA DE CAMPEONES 9 1080P **
-http://192.168.66.98:8080/ace/getstream?id=832525304cbe22ccfb7d3f8ffc95e9ce6d84db50
 #EXTINF:-1 tvg-name="M+ DEPORTES 1080P *" tvg-id="M+ Deportes HD" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 1080P *
 http://192.168.66.98:8080/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
 #EXTINF:-1 tvg-name="M+ DEPORTES 1080P **" tvg-id="M+ Deportes HD" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 1080P **
@@ -100,32 +76,22 @@ http://192.168.66.98:8080/ace/getstream?id=95496de55805b021a8f3b78f3842c3cc5a11e
 http://192.168.66.98:8080/ace/getstream?id=23dafc84a05a5492aa029ba82057ed0e5ab76804
 #EXTINF:-1 tvg-name="M+ DEPORTES 2 1080P **" tvg-id="M+ Deportes 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 2 1080P **
 http://192.168.66.98:8080/ace/getstream?id=c610eb4baa32ac22c17bcc7657d809048262f542
+#EXTINF:-1 tvg-name="M+ DEPORTES 2 *" tvg-id="M+ Deportes 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 2 *
+http://192.168.66.98:8080/ace/getstream?id=8a2a65cc953c7da419d809d536d56b8ba40e8070
+#EXTINF:-1 tvg-name="M+ DEPORTES 3 1080P **" tvg-id="M+ Deportes 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 3 1080P **
+http://192.168.66.98:8080/ace/getstream?id=48f956027c97d84d3c12f63d850769ee54e691a0
 #EXTINF:-1 tvg-name="M+ DEPORTES 3 **" tvg-id="M+ Deportes 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 3 **
 http://192.168.66.98:8080/ace/getstream?id=0ecad50aeee28b29c80844ea56da629327ef4567
-#EXTINF:-1 tvg-name="M+ DEPORTES 5 1080P *" tvg-id="M+ Deportes 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%205.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 5 1080P *
-http://192.168.66.98:8080/ace/getstream?id=3e663ee1dab8a1e57a9c38cc05c48b39fa8c4d9d
-#EXTINF:-1 tvg-name="M+ DEPORTES 5 1080P **" tvg-id="M+ Deportes 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%205.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 5 1080P **
-http://192.168.66.98:8080/ace/getstream?id=87316fec9fdf5f5d5b8e3a6579a96d223fb3e7c0
-#EXTINF:-1 tvg-name="M+ DEPORTES 6 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%206.png" tvg-id="M+ Deportes 6" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 6 1080P **
-http://192.168.66.98:8080/ace/getstream?id=80055ed7c34c882aa489ee17cad2c7298088bcb3
-#EXTINF:-1 tvg-name="M+ DEPORTES 7 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%207.png" tvg-id="M+ Deportes 7" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 7 1080P **
-http://192.168.66.98:8080/ace/getstream?id=45ddb149a5f50319e99045949f7bb632c8b1d894
-#EXTINF:-1 tvg-name="M+ DEPORTES 8 1080P **" tvg-id="M+ Deportes 8" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%208.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ DEPORTES 8 1080P **
-http://192.168.66.98:8080/ace/getstream?id=44102b466001370fe81059c2c2671ab6d2fb6e93
 #EXTINF:-1 tvg-name="DAZN F1 1080P **" tvg-id="DAZN F1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20F1.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN F1 1080P **
-http://192.168.66.98:8080/ace/getstream?id=55ccb5be2bd7e5044c689d4defd05dc517a3b6da
+http://192.168.66.98:8080/ace/getstream?id=103960d205a386d093beb4b220ca94d0050aea1e
 #EXTINF:-1 tvg-name="DAZN F1 1080P **" tvg-id="DAZN F1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20F1.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN F1 1080P **
 http://192.168.66.98:8080/ace/getstream?id=295605d40eee5ba2b9edbae2c69db08e531701e2
 #EXTINF:-1 tvg-name="DAZN F1 1080P **" tvg-id="DAZN F1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20F1.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN F1 1080P **
-http://192.168.66.98:8080/ace/getstream?id=103960d205a386d093beb4b220ca94d0050aea1e
-#EXTINF:-1 tvg-name="DAZN F1 **" tvg-id="DAZN F1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20F1.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN F1 **
-http://192.168.66.98:8080/ace/getstream?id=bde7a5179b0d5dcbcdcadeddddcbcd128aca7c61
+http://192.168.66.98:8080/ace/getstream?id=55ccb5be2bd7e5044c689d4defd05dc517a3b6da
 #EXTINF:-1 tvg-name="DAZN F1 **" tvg-id="DAZN F1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20F1.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN F1 **
 http://192.168.66.98:8080/ace/getstream?id=f2a960329b320cdbbad62293cc24497fba34ea9b
-#EXTINF:-1 tvg-name="DAZN MOTOGP 1080P *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20MotoGP.png" tvg-id="DAZN MotoGP" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN MOTOGP 1080P *
-http://192.168.66.98:8080/ace/getstream?id=a07a333a7cd28c9771b0c7c97f1f491c1bb7fa55
-#EXTINF:-1 tvg-name="DAZN MOTOGP 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20MotoGP.png" tvg-id="DAZN MotoGP" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN MOTOGP 1080P **
-http://192.168.66.98:8080/ace/getstream?id=2ae63a75a42266f5565b0c5938940b0a6b477c32
+#EXTINF:-1 tvg-name="DAZN F1 **" tvg-id="DAZN F1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20F1.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN F1 **
+http://192.168.66.98:8080/ace/getstream?id=c38f839dc3abffba543e222f49b4f877ca3585b7
 #EXTINF:-1 tvg-name="DAZN MOTOGP 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20MotoGP.png" tvg-id="DAZN MotoGP" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN MOTOGP 1080P **
 http://192.168.66.98:8080/ace/getstream?id=31ac5ab3387e6044b301276d75342f351df938f7
 #EXTINF:-1 tvg-name="SKY SPORT MOTOGP 1080P **" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/italy/hd/sky-sport-motogp-hd-it.png" tvg-id="Sky.Sport.MotoGP.it" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",SKY SPORT MOTOGP 1080P **
@@ -139,33 +105,27 @@ http://192.168.66.98:8080/ace/getstream?id=28424d523d5c970e75206f4fbcffd99895f10
 #EXTINF:-1 tvg-name="DAZN 2 1080P **" tvg-id="DAZN 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN 2 1080P **
 http://192.168.66.98:8080/ace/getstream?id=9adc5404e95832b3a671a61c0f5eee8aca517c58
 #EXTINF:-1 tvg-name="DAZN 2 **" tvg-id="DAZN 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN 2 **
-http://192.168.66.98:8080/ace/getstream?id=e222d47f71f0abd349d16c80f21e05e2363b7d6f
-#EXTINF:-1 tvg-name="DAZN 3 1080P **" tvg-id="DAZN 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN 3 1080P **
-http://192.168.66.98:8080/ace/getstream?id=355883b026cb08684ed8ca803d2cf1d6b27e453f
-#EXTINF:-1 tvg-name="DAZN 4 **" tvg-id="DAZN 4 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%204.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN 4 **
-http://192.168.66.98:8080/ace/getstream?id=3f87b384882dba423a7bff6d21a038a85b2d0605
+http://192.168.66.98:8080/ace/getstream?id=148ce09d17e611578d57218e99fedb9319633846
+#EXTINF:-1 tvg-name="DAZN 3 1080P *" tvg-id="DAZN 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN 3 1080P *
+http://192.168.66.98:8080/ace/getstream?id=94f6d749ae77f583c43bab7732e2466c07ee9821
 #EXTINF:-1 tvg-name="M+ VAMOS 1080P *" tvg-id="M+ Vamos HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Vamos.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ VAMOS 1080P *
 http://192.168.66.98:8080/ace/getstream?id=0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e
-#EXTINF:-1 tvg-name="M+ VAMOS 1080P **" tvg-id="M+ Vamos HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Vamos.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ VAMOS 1080P **
-http://192.168.66.98:8080/ace/getstream?id=38acdea44fd6dfd7cbc7593a2a8fb9c645b3ee5b
-#EXTINF:-1 tvg-name="M+ VAMOS **" tvg-id="M+ Vamos HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Vamos.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ VAMOS **
-http://192.168.66.98:8080/ace/getstream?id=d2b60ae80303e357ee7a5272c4e9ef6f5fe08412
-#EXTINF:-1 tvg-name="M+ VAMOS 2 1080P **" tvg-id="M+ Vamos 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Vamos%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ VAMOS 2 1080P **
-http://192.168.66.98:8080/ace/getstream?id=88c45e0e613255bd8c696aed7fa65278ae8a72d9
-#EXTINF:-1 tvg-name="M+ VAMOS 2 1080P **" tvg-id="M+ Vamos 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Vamos%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ VAMOS 2 1080P **
-http://192.168.66.98:8080/ace/getstream?id=ebf986d169ee4c431cfda362808545713a605ffd
 #EXTINF:-1 tvg-name="M+ VAMOS 2 *" tvg-id="M+ Vamos 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Vamos%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ VAMOS 2 *
 http://192.168.66.98:8080/ace/getstream?id=f1343bf9e20920f9f96630d2fccc2982513f4099
-#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 1080P *" tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",LALIGA TV HYPERMOTION 1080P *
-http://192.168.66.98:8080/ace/getstream?id=19e2061cfd1f523e45263d16cf824f2bda4ca22f
-#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION 1080P **" tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",LALIGA TV HYPERMOTION 1080P **
-http://192.168.66.98:8080/ace/getstream?id=77b9f227dbf9cc60c58e490ad889fb3691a9bf04
-#EXTINF:-1 tvg-name="LALIGA TV HYPERMOTION *" tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",LALIGA TV HYPERMOTION *
-http://192.168.66.98:8080/ace/getstream?id=5226f51965d8321d09b2ec76584b0db88879e155
-#EXTINF:-1 tvg-name="RFEF TV 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png" tvg-id="Primera Federación" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",RFEF TV 1080P **
-http://192.168.66.98:8080/ace/getstream?id=5f1481c89c0196d8ffa1a1c2bec7ea977e30eb65
+#EXTINF:-1 tvg-name="M+ VAMOS 3 **" tvg-id="M+ Vamos 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Vamos%203.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ VAMOS 3 **
+http://192.168.66.98:8080/ace/getstream?id=d805925914f71ac95a6ad85f7393c8de76e5b92e
+#EXTINF:-1 tvg-name="RFEF TV 1080P *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png" tvg-id="Primera Federación" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",RFEF TV 1080P *
+http://192.168.66.98:8080/ace/getstream?id=10485266e6d037d536f38c0428b3008b13cc8697
+#EXTINF:-1 tvg-name="RFEF TV 1080P *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png" tvg-id="Primera Federación" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",RFEF TV 1080P *
+http://192.168.66.98:8080/ace/getstream?id=1e99835c89e15cb5b77867e5410a9589dc13519b
+#EXTINF:-1 tvg-name="M+ GOLF 1080P *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Golf.png" tvg-id="M+ Golf HD" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ GOLF 1080P *
+http://192.168.66.98:8080/ace/getstream?id=652a063706138ea00f9e4ee050514e1d2996ee14
+#EXTINF:-1 tvg-name="M+ GOLF *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Golf.png" tvg-id="M+ Golf HD" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ GOLF *
+http://192.168.66.98:8080/ace/getstream?id=4b03c7f4adff11a3a83952ef4daed1b46eda71f1
 #EXTINF:-1 tvg-name="M+ GOLF 2 1080P **" tvg-id="M+ Golf 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Golf%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ GOLF 2 1080P **
 http://192.168.66.98:8080/ace/getstream?id=04fa0bfdb4592c3301a81f29c70e6f3093ce51e7
+#EXTINF:-1 tvg-name="EUROSPORT 1 1080P *" tvg-id="Eurosport 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",EUROSPORT 1 1080P *
+http://192.168.66.98:8080/ace/getstream?id=e1b859d6fdb5c9bc872bf6ba02c8cd21f1d4f6bf
 #EXTINF:-1 tvg-name="EUROSPORT 1 1080P **" tvg-id="Eurosport 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",EUROSPORT 1 1080P **
 http://192.168.66.98:8080/ace/getstream?id=28d5d8b3a7a617523dcd71b540bb44be4a528f7d
 #EXTINF:-1 tvg-name="EUROSPORT 2 1080P *" tvg-id="Eurosport 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%202.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",EUROSPORT 2 1080P *
@@ -180,36 +140,46 @@ http://192.168.66.98:8080/ace/getstream?id=3bf0fd7e57acab22a7facc22b23aebde28bf1
 http://192.168.66.98:8080/ace/getstream?id=5ded17ff083a4c4f4396e7a8e0311386b7ac2547
 #EXTINF:-1 tvg-name="SPORT TV4 1080P *" tvg-id="SPORT.TV4.HD.pt" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/fjy5d31700902671.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",SPORT TV4 1080P *
 http://192.168.66.98:8080/ace/getstream?id=17a2937361754ec2e386e1ea494aa633b8796506
-#EXTINF:-1 tvg-name="SPORT TV3 **" tvg-id="SPORT.TV3.HD.pt" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/fjy5d31700902671.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",SPORT TV3 **
-http://192.168.66.98:8080/ace/getstream?id=282219554898a08e6c028e78162b29e28fa4b51e
-#EXTINF:-1 tvg-name="OFF **" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",OFF **
-http://192.168.66.98:8080/ace/getstream?id=6f0763803a57aa20145453cc3d24f4437b367bbb
-#EXTINF:-1 tvg-name="OFF **" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",OFF **
-http://192.168.66.98:8080/ace/getstream?id=299494bc938d851d5f8ebfa7e5de6974d3d247da
+#EXTINF:-1 tvg-name="BEIN SPORTS TR 1080P *" tvg-logo="https://i.ibb.co/3fPVPLL/Bein1.png" tvg-id="Beinsports.tr" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",BEIN SPORTS TR 1080P *
+http://192.168.66.98:8080/ace/getstream?id=226344c6f83dae5234051488c6e7bde9867c8492
 #EXTINF:-1 tvg-name="DAZN BALONCESTO 1080P *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto.png" tvg-id="DAZN Baloncesto" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN BALONCESTO 1080P *
 http://192.168.66.98:8080/ace/getstream?id=197bc4543a34b3667c4bd0ae5756fdd0b1c525f3
 #EXTINF:-1 tvg-name="DAZN BALONCESTO 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto.png" tvg-id="DAZN Baloncesto" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN BALONCESTO 1080P **
 http://192.168.66.98:8080/ace/getstream?id=131cc8c9f54e179e26651d79623f346fe0d97a74
+#EXTINF:-1 tvg-name="DAZN BALONCESTO 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto.png" tvg-id="DAZN Baloncesto" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN BALONCESTO 1080P **
+http://192.168.66.98:8080/ace/getstream?id=8a9732eb065d0b18dbd202d014fcf9716f52ae00
+#EXTINF:-1 tvg-name="M+ BALONCESTO 1080P *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto.png" tvg-id="M+ Baloncesto" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ BALONCESTO 1080P *
+http://192.168.66.98:8080/ace/getstream?id=c163653b1f2640f6e540ce7eb12f5dd5cb7207f1
 #EXTINF:-1 tvg-name="M+ BALONCESTO 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto.png" tvg-id="M+ Baloncesto" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ BALONCESTO 1080P **
 http://192.168.66.98:8080/ace/getstream?id=442352c81db7c6be369973ae24f600f79032822c
+#EXTINF:-1 tvg-name="NBA ESPN 1080P *" tvg-id="ESPN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/espn-us.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",NBA ESPN 1080P *
+http://192.168.66.98:8080/ace/getstream?id=43d3494afe4311794da6cf22eca2ce027f7e7659
+#EXTINF:-1 tvg-name="NBA League Pass 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nba-league-pass-hz-us.png" tvg-id="NBA.League.Pass.1.us2" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",NBA LEAGUE PASS 1080P *
+http://192.168.66.98:8080/ace/getstream?id=3a4d97d4c76e21e161f4e99966d81db23e14471b
 #EXTINF:-1 tvg-name="NBA League Pass 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nba-league-pass-hz-us.png" tvg-id="NBA.League.Pass.1.us2" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",NBA LEAGUE PASS 1080P *
 http://192.168.66.98:8080/ace/getstream?id=76afa0fa7f8caaf423fafd8ff9805972e0d3755c
+#EXTINF:-1 tvg-name="NBA League Pass 1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/nba-league-pass-hz-us.png" tvg-id="NBA.League.Pass.1.us2" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",NBA LEAGUE PASS 1080P *
+http://192.168.66.98:8080/ace/getstream?id=8e695129aeb8a16d5a8b35363c38bb97218a802b
 #EXTINF:-1 tvg-name="DAZN BALONCESTO *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto.png" tvg-id="DAZN Baloncesto" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN BALONCESTO *
 http://192.168.66.98:8080/ace/getstream?id=3cc524b7fd999998c0d14c478e6f9391eb7fdf23
 #EXTINF:-1 tvg-name="DAZN BALONCESTO **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto.png" tvg-id="DAZN Baloncesto" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN BALONCESTO **
-http://192.168.66.98:8080/ace/getstream?id=f770d8ac1d71294c9d23ff4511e89ec3ca0447a8
+http://192.168.66.98:8080/ace/getstream?id=dd59d152fcddfe025466895690e7a4b79377871d
 #EXTINF:-1 tvg-name="DAZN BALONCESTO 2 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%202.png" tvg-id="DAZN Baloncesto 2" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN BALONCESTO 2 1080P **
 http://192.168.66.98:8080/ace/getstream?id=409f8413468fac1e3f6f4e2fcc3e5ecc37a620a1
 #EXTINF:-1 tvg-name="M+ BALONCESTO 2 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%202.png" tvg-id="M+ Baloncesto 2" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ BALONCESTO 2 1080P **
-http://192.168.66.98:8080/ace/getstream?id=3d39a32ec8ddf7f757608477796b5159855816b4
+http://192.168.66.98:8080/ace/getstream?id=909c0f4f8d8bace50cf4576576ad5d85649e31ea
 #EXTINF:-1 tvg-name="DAZN BALONCESTO 2 *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%202.png" tvg-id="DAZN Baloncesto 2" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN BALONCESTO 2 *
 http://192.168.66.98:8080/ace/getstream?id=add01077678e4ad3ddb9df802db926573f3ca089
 #EXTINF:-1 tvg-name="DAZN BALONCESTO 3 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%203.png" tvg-id="DAZN Baloncesto 3" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN BALONCESTO 3 1080P **
-http://192.168.66.98:8080/ace/getstream?id=8f622b4dd8b12f6f828d090a34e7d83d60b23051
+http://192.168.66.98:8080/ace/getstream?id=94d7de313f018ddd68a7b13b5237f2fe3064c955
+#EXTINF:-1 tvg-name="M+ BALONCESTO 3 1080P *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%203.png" tvg-id="M+ Baloncesto 3" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ BALONCESTO 3 1080P *
+http://192.168.66.98:8080/ace/getstream?id=38baf312943a30256ffcb1a604e43939555aff9f
 #EXTINF:-1 tvg-name="M+ BALONCESTO 3 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%203.png" tvg-id="M+ Baloncesto 3" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ BALONCESTO 3 1080P **
 http://192.168.66.98:8080/ace/getstream?id=3c419f0afab24e78a27ff4e84a059e0ca03ca0b1
-#EXTINF:-1 tvg-name="M+ BALONCESTO 4 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%204.png" tvg-id="M+ Baloncesto 4" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",M+ BALONCESTO 4 1080P **
-http://192.168.66.98:8080/ace/getstream?id=ee9ced56438a4e8a18135bf3cd6bdbb7c59ae067
+#EXTINF:-1 tvg-name="DAZN BALONCESTO 3 *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%203.png" tvg-id="DAZN Baloncesto 3" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",DAZN BALONCESTO 3 *
+http://192.168.66.98:8080/ace/getstream?id=bafcab6b8c64994f362e3683a096cc0d2eedaceb
+#EXTINF:-1 tvg-name="A PUNT 1080P *" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/a-punt-es.png" tvg-id="À Punt" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",A PUNT 1080P *
+http://192.168.66.98:8080/ace/getstream?id=d959d04c1522e7d719500701cb65405f8991e09e
 #EXTINF:-1 tvg-name="A PUNT 1080P **" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/a-punt-es.png" tvg-id="À Punt" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",A PUNT 1080P **
 http://192.168.66.98:8080/ace/getstream?id=56e4a44e176b80b41fd291c172d3c6180a48108a
 #EXTINF:-1 tvg-name="CUATRO 1080P **" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/cuatro-es.png" tvg-id="Cuatro HD" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",CUATRO 1080P **
@@ -222,6 +192,10 @@ http://192.168.66.98:8080/ace/getstream?id=2f16e7caa3ded1a6fbced59d9bc9d42eb4cb0
 http://192.168.66.98:8080/ace/getstream?id=280f024f2acb4248760c48bea2b9d3c76e1b8e1d
 #EXTINF:-1 tvg-name="LA 1 TVE 1080P **" tvg-id="La 1 HD" tvg-logo="https://i.ibb.co/Vf2GT70/la1.png" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",LA 1 TVE 1080P **
 http://192.168.66.98:8080/ace/getstream?id=c716ee2a4842eb465d99cced065d2a8aa26086b1
+#EXTINF:-1 tvg-name="LA 2 TVE 1080P *" tvg-id="La 2" tvg-logo="https://img2.rtve.es/n/2220921" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",LA 2 TVE 1080P *
+http://192.168.66.98:8080/ace/getstream?id=29e1ca2022b63b1c0e62738c5470b4d44a6f483a
+#EXTINF:-1 tvg-name="LA 2 TVE 1080P **" tvg-id="La 2" tvg-logo="https://img2.rtve.es/n/2220921" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",LA 2 TVE 1080P **
+http://192.168.66.98:8080/ace/getstream?id=445b590ac4beb69c4e3c7bc81521f561c21c5498
 #EXTINF:-1 tvg-name="REAL MADRID TV 1080P *" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png" tvg-id="Real Madrid TV" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",REAL MADRID TV 1080P *
 http://192.168.66.98:8080/ace/getstream?id=8009c90cf142f00ca7f47af5efe9d016cdcefa24
 #EXTINF:-1 tvg-name="REAL MADRID TV 1080P **" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/real-madrid-tv-es.png" tvg-id="Real Madrid TV" group-title="⭐ ELCANO [MÁXIMA CALIDAD]",REAL MADRID TV 1080P **
@@ -412,11 +386,6 @@ http://192.168.66.98:8080/ace/getstream?id=d1d9ec2361a6ac8edc0b2841866383768cc28
 #EXTINF:-1 tvg-id="DAZN 4 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%204.png" group-title="📺 DAZN",⭐️ DAZN 4
 http://192.168.66.98:8080/ace/getstream?id=7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
 # ==========================================
-# CARPETA: ⚽ HYPERMOTION
-# ==========================================
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="⚽ HYPERMOTION",LALIGA TV HYPERMOTION
-http://192.168.66.98:8080/ace/getstream?id=135c420f704d717b8913b2a66b2722fd6b2c127c
-# ==========================================
 # CARPETA: 🏎️ F1
 # ==========================================
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20F1.png" group-title="🏎️ F1",DAZN F1
@@ -440,6 +409,11 @@ http://192.168.66.98:8080/ace/getstream?id=4c5edd25e0b77512172aa1b06c55773ff0d8c
 http://192.168.66.98:8080/ace/getstream?id=36e61c0f5bf9c83ef3bfe9777e3d2f7d9e8e62df
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20MotoGP.png" group-title="🏍️ MotoGP",DAZN MOTOGP OP. 5
 http://192.168.66.98:8080/ace/getstream?id=3104d58909f284e949844fb6a39e0baf1a6fc3e4
+# ==========================================
+# CARPETA: ⚽ HYPERMOTION
+# ==========================================
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="⚽ HYPERMOTION",LALIGA TV HYPERMOTION
+http://192.168.66.98:8080/ace/getstream?id=135c420f704d717b8913b2a66b2722fd6b2c127c
 # ==========================================
 # CARPETA:DEPORTES+VAMOS🎾⛳
 # ==========================================
@@ -544,7 +518,7 @@ http://192.168.66.98:8080/ace/getstream?id=3b2bd7daedec3ef9fb72de78ea05b58a26fd4
 http://192.168.66.98:8080/ace/getstream?id=6b1fae4ad99474bd8dde2113c9a0d36bf6717aa3
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-logo="https://i.ibb.co/M6h4Qyd/euro2.png" group-title="🚴 EUROSPORT",EUROSPORT 2 HD (SPORT TV)
 http://192.168.66.98:8080/ace/getstream?id=6176281b9c46a5621a0e88524f8dc621f173b8e0
-# Ultima sincronizacion: 2026-12-03 21:24:03#EXTINF:-1,ESPN HD [US] --> SPORTTV
+# Ultima sincronizacion: 2026-12-04 21:42:36#EXTINF:-1,ESPN HD [US] --> SPORTTV
 http://192.168.66.98:8080/ace/getstream?id=4b4907de51ec11087d4bed5876f2a0c68264f442
 #EXTINF:-1, ESPN2 [US] --> SPORTTV
 http://192.168.66.98:8080/ace/getstream?id=664eb5fe460b96941aed633959a845b185cd8394
