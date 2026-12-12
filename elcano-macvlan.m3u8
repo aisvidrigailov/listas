@@ -65,9 +65,9 @@ http://192.168.66.98:8080/ace/getstream?id=15a248cca55d2fe77b047f78316bd1ad040c8
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
 http://192.168.66.98:8080/ace/getstream?id=d617b21308586dd2e7519d100908373e016d10d6
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-http://192.168.66.98:8080/ace/getstream?id=093ee9a0b6b526f37f1b746b181b705041c072ae
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
 http://192.168.66.98:8080/ace/getstream?id=050b5aa555e30f2e5c198b82f9569edd9cb11073
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
+http://192.168.66.98:8080/ace/getstream?id=093ee9a0b6b526f37f1b746b181b705041c072ae
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="LA LIGA",M+ LaLiga 2 1080p **
 http://192.168.66.98:8080/ace/getstream?id=180fd0cad76517af3f856a673d0c1e1beab48968
 #EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="LA LIGA",M+ LaLiga 4 720p **
@@ -85,9 +85,9 @@ http://192.168.66.98:8080/ace/getstream?id=657e784948a145197d1b1b1025c620017c944
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 4 1080p **
 http://192.168.66.98:8080/ace/getstream?id=5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 5 1080p **
-http://192.168.66.98:8080/ace/getstream?id=60009be8fc98e40110c646ae912e5ccaca873686
-#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 5 1080p **
 http://192.168.66.98:8080/ace/getstream?id=7461a2312849421e9a34e87a54a311830e6813d5
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 5 1080p **
+http://192.168.66.98:8080/ace/getstream?id=60009be8fc98e40110c646ae912e5ccaca873686
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 1080p **
 http://192.168.66.98:8080/ace/getstream?id=e708f56202d72ee22e29ce5bd36c56092365dd80
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 6 1080p **
@@ -158,10 +158,10 @@ http://192.168.66.98:8080/ace/getstream?id=125aaa7e6bf43576694f9a9be2130c154d1f1
 http://192.168.66.98:8080/ace/getstream?id=4a425088ff28fa8bec4ecbd0be8859ad3147630c
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p **
 http://192.168.66.98:8080/ace/getstream?id=f465ca1864d69432c321b56b34a4a2405456f64f
-#EXTINF:-1 group-title="OTROS",Tyson Fury vs Anthony Joshua **
-http://192.168.66.98:8080/ace/getstream?id=d768f7a6deea74ecfc934c26663db5234077b69a
 #EXTINF:-1 group-title="OTROS",TYSON FURY VS ANTHONY JOSHUA **
 http://192.168.66.98:8080/ace/getstream?id=47cb55c0c7bc697e57f48c8cb8ea773fb00ed2ec
+#EXTINF:-1 group-title="OTROS",Tyson Fury vs Anthony Joshua **
+http://192.168.66.98:8080/ace/getstream?id=d768f7a6deea74ecfc934c26663db5234077b69a
 #EXTINF:-1 group-title="OTROS",Tyson Fury vs Anthony Joshua - 5:00 PM - Netflix Español **
 http://192.168.66.98:8080/ace/getstream?id=d5659d46afae95cc83f901b955a6ed5b2f03ef81
 #EXTINF:-1 group-title="OTROS",TYSON FURY VS ANTHONY JOSHUA NETFLIX **
