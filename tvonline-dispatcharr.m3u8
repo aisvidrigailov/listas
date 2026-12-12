@@ -180,13 +180,13 @@ http://acexy:8080/ace/getstream?id=a2a0bddf8816babbbc1a700521df07f8a27750ea
 http://acexy:8080/ace/getstream?id=f7cbf852e441ff3b1add8f63f8fa4bddf5c12345
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p **
 http://acexy:8080/ace/getstream?id=f465ca1864d69432c321b56b34a4a2405456f64f
-#EXTINF:-1, ESPN HD [US] --> SPORTTV
-http://acexy:8080/ace/getstream?id=4b4907de51ec11087d4bed5876f2a0c68264f442
-#EXTINF:-1, ESPN2 [US] --> SPORTTV
-http://acexy:8080/ace/getstream?id=664eb5fe460b96941aed633959a845b185cd8394
+#EXTINF:-1, NBA TV [US] --> SPORTTV
+http://acexy:8080/ace/getstream?id=e72d03fb9694164317260f684470be9ab781ed95
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
 http://acexy:8080/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
 #EXTINF:-1, FOX Sports 2 HD [US] --> SPORTTV
 http://acexy:8080/ace/getstream?id=cba8d369eac629b577750edb90370cd1c5fb03b7
-#EXTINF:-1, NBA TV [US] --> SPORTTV
-http://acexy:8080/ace/getstream?id=e72d03fb9694164317260f684470be9ab781ed95
+#EXTINF:-1, ESPN HD [US] --> SPORTTV
+http://acexy:8080/ace/getstream?id=4b4907de51ec11087d4bed5876f2a0c68264f442
+#EXTINF:-1, ESPN2 [US] --> SPORTTV
+http://acexy:8080/ace/getstream?id=664eb5fe460b96941aed633959a845b185cd8394
