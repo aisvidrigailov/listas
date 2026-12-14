@@ -29,9 +29,9 @@ http://192.168.66.98:8080/ace/getstream?id=5fc8ed2e8055f14f5f8d80eaf970f8018d8c2
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
 http://192.168.66.98:8080/ace/getstream?id=6164f5fed6b14e5a6509f259d72dee7570090021
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
-http://192.168.66.98:8080/ace/getstream?id=0080e1c0dace8dac0567f0e0bbc62ff54d851f65
-#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
 http://192.168.66.98:8080/ace/getstream?id=70d2f5c067bc6cd376a47783c66e915922c14b43
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
+http://192.168.66.98:8080/ace/getstream?id=0080e1c0dace8dac0567f0e0bbc62ff54d851f65
 #EXTINF:-1 group-title="AYUDANOS",AYUDANOS *
 http://192.168.66.98:8080/ace/getstream?id=e44fc871b950417a67ec9851e2c1ed2b1d1c547f
 #EXTINF:-1 group-title="AYUDANOS",AYUDANOS **
