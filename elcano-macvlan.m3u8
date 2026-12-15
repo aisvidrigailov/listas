@@ -34,8 +34,6 @@ http://192.168.66.98:8080/ace/getstream?id=3b26e6c207d6eb36f26028c2ffb9468b796be
 http://192.168.66.98:8080/ace/getstream?id=219cb40ab7f6088770545670f0d80c80173d12de
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p **
 http://192.168.66.98:8080/ace/getstream?id=dbebe7284da3c2aece3b7a86139852b43f536d82
-#EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 5 1080p *
-http://192.168.66.98:8080/ace/getstream?id=982457dc728a264fe192e9f767145201df3f1a72
 #EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 720p *
 http://192.168.66.98:8080/ace/getstream?id=ae3df9af80673891226817f0f8839542745b06e8
 #EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 1080p *
@@ -95,9 +93,9 @@ http://192.168.66.98:8080/ace/getstream?id=013082ea66efb74a3adb774e62d3c9584d71d
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p *
 http://192.168.66.98:8080/ace/getstream?id=bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
-http://192.168.66.98:8080/ace/getstream?id=5c3503694678989bf60972a3aa4b2051feaacbeb
-#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
 http://192.168.66.98:8080/ace/getstream?id=0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
+http://192.168.66.98:8080/ace/getstream?id=5c3503694678989bf60972a3aa4b2051feaacbeb
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 2 1080p *
 http://192.168.66.98:8080/ace/getstream?id=424065d6d1e52f7aa752d17d8edc3a445ce14923
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 720p **
@@ -173,17 +171,15 @@ http://192.168.66.98:8080/ace/getstream?id=d2242470d11e5ea9b9342ac16bbff3505796e
 #EXTINF:-1 group-title="GOLF",Sky Sport Golf **
 http://192.168.66.98:8080/ace/getstream?id=263eb5021d5dcb362cdbdb55fc15a8d853a737e7
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
+http://192.168.66.98:8080/ace/getstream?id=dd2c5fb5dce25c267d5aee033a69860cb23f87bf
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
 http://192.168.66.98:8080/ace/getstream?id=fdacfdae67638ff641f7a798612734a9aac63bb7
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
 http://192.168.66.98:8080/ace/getstream?id=07f8e78a1a3caf3b0af7f53bf421f974483c0db5
-#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
-http://192.168.66.98:8080/ace/getstream?id=dd2c5fb5dce25c267d5aee033a69860cb23f87bf
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/hXinMW0gpJZ21tefgfVij_aZ3V1g3zS2-Dw5HN2zOXkFZiYrWSHhcEDp9xIKN93eVAgH550-Og=s900-c-k-c0x00ffffff-no-rj" group-title="MOTOGP",Sky Sport MotoGP 1080p **
 http://192.168.66.98:8080/ace/getstream?id=fb1af5d29b4beec0163b72238f7acc4d7b74565d
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p *
 http://192.168.66.98:8080/ace/getstream?id=4085f03ff041ed855b3f1097e4c33956e21f3841
-#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p *
-http://192.168.66.98:8080/ace/getstream?id=1c9db13213b85ce31f1f52344f07d25e8ef27cf4
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p **
 http://192.168.66.98:8080/ace/getstream?id=7ac4ac67c57882b0aef80a1b9d27c8ae1ca8ca00
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
