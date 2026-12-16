@@ -474,7 +474,7 @@ http://acestream-engine:8080/ace/getstream?id=180ae76e6b3e9629fbf4e56eca50f0b905
 http://acestream-engine:8080/ace/getstream?id=d2242470d11e5ea9b9342ac16bbff3505796eca5
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE **" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE **
 http://acestream-engine:8080/ace/getstream?id=61d1eb8e127587dbf9b07c38a2f94685781d17df
-# Ultima sincronizacion: 2026-12-15 23:53:21
+# Ultima sincronizacion: 2026-12-16 01:19:55
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
 http://acestream-engine:8080/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
 #EXTINF:-1, FOX Sports 2 HD [US] --> SPORTTV
