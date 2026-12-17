@@ -24,8 +24,6 @@ http://acestream-engine:8080/ace/getstream?id=a7765a1772ffc1a265ea1ed1e57cc8d832
 http://acestream-engine:8080/ace/getstream?id=4085f03ff041ed855b3f1097e4c33956e21f3841
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p **
 http://acestream-engine:8080/ace/getstream?id=fa365e95ca3db3d324b3b4e2e106beb8a960b39a
-#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p **
-http://acestream-engine:8080/ace/getstream?id=2eac4b2b50bf9caee0df5c67a0b7555e3a5c1d03
 #EXTINF:-1 group-title="OTROS",OFF siempre *
 http://acestream-engine:8080/ace/getstream?id=b7ec41cc31c882e4bd7c76917996d6301d8b1a10
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
