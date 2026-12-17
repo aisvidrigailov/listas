@@ -14,10 +14,14 @@
 #EXTGRP: group-title="RFEF TV" group-logo="https://rfef.es/themes/custom/rfef/img/rfef-share.png"
 #EXTGRP: group-title="TDT" group-logo="https://i.ibb.co/j9xn42jB/logo-tdt.png"
 
-#EXTINF:-1 group-title="AYUDANOS",AYUDANOS *
-http://acestream-engine:8080/ace/getstream?id=cf3ced93a94689b52b49ff011adc3c4b7bf4f2d0
-#EXTINF:-1 group-title="AYUDANOS",AYUDANOS **
-http://acestream-engine:8080/ace/getstream?id=b6887b4554e16dbbc60bb8f16e24b2e6febf51c6
+#EXTINF:-1 tvg-logo="https://espnpressroom.com/us/files/2023/02/New-NBA-Logo.png" group-title="NBA",NBA ESPN 720p *
+http://acestream-engine:8080/ace/getstream?id=5ec43665cc18a8536a2bab104cea4a1f5839b05c
+#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p *
+http://acestream-engine:8080/ace/getstream?id=4085f03ff041ed855b3f1097e4c33956e21f3841
+#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p **
+http://acestream-engine:8080/ace/getstream?id=fa365e95ca3db3d324b3b4e2e106beb8a960b39a
+#EXTINF:-1 group-title="OTROS",OFF siempre *
+http://acestream-engine:8080/ace/getstream?id=b7ec41cc31c882e4bd7c76917996d6301d8b1a10
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
 http://acestream-engine:8080/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
 #EXTINF:-1, FOX Sports 2 HD [US] --> SPORTTV
