@@ -14,12 +14,18 @@
 #EXTGRP: group-title="RFEF TV" group-logo="https://rfef.es/themes/custom/rfef/img/rfef-share.png"
 #EXTGRP: group-title="TDT" group-logo="https://i.ibb.co/j9xn42jB/logo-tdt.png"
 
-#EXTINF:-1 tvg-logo="https://espnpressroom.com/us/files/2023/02/New-NBA-Logo.png" group-title="NBA",NBA ESPN 720p *
-http://acestream-engine:8080/ace/getstream?id=5ec43665cc18a8536a2bab104cea4a1f5839b05c
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 720p *
+http://acestream-engine:8080/ace/getstream?id=b4887efefe2ec4453d661ace41cc33e2cfc3a6a9
+#EXTINF:-1 tvg-id="M+ Deportes 6" tvg-logo="https://www.movistarplus.es/recorte/n/caratula5/M2114916V1621463" group-title="MOVISTAR DEPORTES",M+ Deportes 6 1080p *
+http://acestream-engine:8080/ace/getstream?id=0d1083284f941eb10201ad06c0ed59192a106909
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p *
+http://acestream-engine:8080/ace/getstream?id=a7765a1772ffc1a265ea1ed1e57cc8d83283e3dd
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p *
 http://acestream-engine:8080/ace/getstream?id=4085f03ff041ed855b3f1097e4c33956e21f3841
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p **
 http://acestream-engine:8080/ace/getstream?id=fa365e95ca3db3d324b3b4e2e106beb8a960b39a
+#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p **
+http://acestream-engine:8080/ace/getstream?id=2eac4b2b50bf9caee0df5c67a0b7555e3a5c1d03
 #EXTINF:-1 group-title="OTROS",OFF siempre *
 http://acestream-engine:8080/ace/getstream?id=b7ec41cc31c882e4bd7c76917996d6301d8b1a10
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
