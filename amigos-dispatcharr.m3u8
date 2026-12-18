@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://www.tdtchannels.com/epg/TV.xml.gz,https://www.open-epg.com/files/spain.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz" tvg-shift="0" refresh="3600"
 #EXTVLCOPT:network-caching=1000
-# ELCANO-ORIGEN-V1-SHA256: 8d9e6aed1b1e04864289661846cb593c99a62bc32b8e4bde5706e962ad8a76ce
+# ELCANO-ORIGEN-V1-SHA256: bfc3706b54c3cad204cc62592c0ce16aa4f4dbb9025989cff7fcc7bb303eb3b0
 # ELCANO-ORIGEN-V1: IyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0=
 # ELCANO-ORIGEN-V1: IyBaT05BIEFVVE9NQVRJQ0E6IOKtkCBFTENBTk8gW03DgVhJTUEgQ0FMSURBRF0=
 # ELCANO-ORIGEN-V1: IyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0=
@@ -29,9 +29,9 @@
 # ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iTSsgVkFNT1MgMyAqIiB0dmctaWQ9Ik0rIFZhbW9zIDMiIHR2Zy1sb2dvPSJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vZGF2aWRtdW1hL3BpY29uc19kb2JsZU0vbWFzdGVyL2ljb24vTSUyQiUyMFZhbW9zJTIwMy5wbmciIGdyb3VwLXRpdGxlPSLirZAgRUxDQU5PIFtNw4FYSU1BIENBTElEQURdIixNKyBWQU1PUyAzICo=
 # ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9NzkyMWM0Njc3OGI1N2ZmYmY3ZDQ5NzM5NzhhZmU4ODNiZDI1Mzk5ZQ==
 # ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iUkZFRiBUViAxMDgwUCAqKiIgdHZnLWxvZ289Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9kYXZpZG11bWEvcGljb25zX2RvYmxlTS9tYXN0ZXIvaWNvbi9QcmltZXJhJTIwRmVkZXJhY2klQzMlQjNuLnBuZyIgdHZnLWlkPSJQcmltZXJhIEZlZGVyYWNpw7NuIiBncm91cC10aXRsZT0i4q2QIEVMQ0FOTyBbTcOBWElNQSBDQUxJREFEXSIsUkZFRiBUViAxMDgwUCAqKg==
-# ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9ODNjYjRiZDFjYzJiOWNlN2E1YmY4ZGVkYjM2ZWE1NDgxYmMwMTNhYw==
-# ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iUkZFRiBUViAxMDgwUCAqKiIgdHZnLWxvZ289Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9kYXZpZG11bWEvcGljb25zX2RvYmxlTS9tYXN0ZXIvaWNvbi9QcmltZXJhJTIwRmVkZXJhY2klQzMlQjNuLnBuZyIgdHZnLWlkPSJQcmltZXJhIEZlZGVyYWNpw7NuIiBncm91cC10aXRsZT0i4q2QIEVMQ0FOTyBbTcOBWElNQSBDQUxJREFEXSIsUkZFRiBUViAxMDgwUCAqKg==
 # ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9YjJmNGE4NGMyNDhlOTBkMmFlY2RkNzVmODZkNTc2NzAyYTZiNjY3Zg==
+# ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iUkZFRiBUViAxMDgwUCAqKiIgdHZnLWxvZ289Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9kYXZpZG11bWEvcGljb25zX2RvYmxlTS9tYXN0ZXIvaWNvbi9QcmltZXJhJTIwRmVkZXJhY2klQzMlQjNuLnBuZyIgdHZnLWlkPSJQcmltZXJhIEZlZGVyYWNpw7NuIiBncm91cC10aXRsZT0i4q2QIEVMQ0FOTyBbTcOBWElNQSBDQUxJREFEXSIsUkZFRiBUViAxMDgwUCAqKg==
+# ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9ODNjYjRiZDFjYzJiOWNlN2E1YmY4ZGVkYjM2ZWE1NDgxYmMwMTNhYw==
 # ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iTSsgR09MRiAxMDgwUCAqKiIgdHZnLWxvZ289Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9kYXZpZG11bWEvcGljb25zX2RvYmxlTS9tYXN0ZXIvaWNvbi9NJTJCJTIwR29sZi5wbmciIHR2Zy1pZD0iTSsgR29sZiBIRCIgZ3JvdXAtdGl0bGU9IuKtkCBFTENBTk8gW03DgVhJTUEgQ0FMSURBRF0iLE0rIEdPTEYgMTA4MFAgKio=
 # ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9MDMyOGVlYzc5MjUwMzA1NmJlOGM4YzU0YTM1MGE0YThmMDgxM2U5Yw==
 # ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctaWQ9IlNreVNwLkdvbGYuSEQudWsiIGdyb3VwLXRpdGxlPSLirZAgRUxDQU5PIFtNw4FYSU1BIENBTElEQURdIixTS1kgU1BPUlRTIEdPTEYgKg==
@@ -103,9 +103,9 @@ http://acestream-engine:8080/ace/getstream?id=3097d7e7ff0fe414711ee067a841168b6f
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",LALIGA TV HYPERMOTION [SHICKAT]
 http://acestream-engine:8080/ace/getstream?id=135c420f704d717b8913b2a66b2722fd6b2c127c
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="RFEF TV 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png" tvg-id="Primera Federación" group-title="⚽ LIGA, SEGUNDA Y RFEF",RFEF TV 1080P **
-http://acestream-engine:8080/ace/getstream?id=83cb4bd1cc2b9ce7a5bf8dedb36ea5481bc013ac
-#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="RFEF TV 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png" tvg-id="Primera Federación" group-title="⚽ LIGA, SEGUNDA Y RFEF",RFEF TV 1080P **
 http://acestream-engine:8080/ace/getstream?id=b2f4a84c248e90d2aecdd75f86d576702a6b667f
+#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="RFEF TV 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20Federaci%C3%B3n.png" tvg-id="Primera Federación" group-title="⚽ LIGA, SEGUNDA Y RFEF",RFEF TV 1080P **
+http://acestream-engine:8080/ace/getstream?id=83cb4bd1cc2b9ce7a5bf8dedb36ea5481bc013ac
 # ==========================================
 # CARPETA: 🎬 MOVISTAR PLUS, CINE Y SERIES
 # ==========================================
@@ -330,7 +330,7 @@ http://acestream-engine:8080/ace/getstream?id=724bd560abd94bae7cb31044c962b373df
 http://acestream-engine:8080/ace/getstream?id=491a83f7e52cecab268e3b9adbcf845846ba704a
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE *" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE *
 http://acestream-engine:8080/ace/getstream?id=fb0579e07e6d8400912aac2513c3b64b0eb62649
-# Ultima sincronizacion: 2026-12-18 11:24:55
+# Ultima sincronizacion: 2026-12-18 12:25:47
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
 http://acestream-engine:8080/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
 #EXTINF:-1, FOX Sports 2 HD [US] --> SPORTTV
