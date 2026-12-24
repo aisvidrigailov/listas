@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://www.tdtchannels.com/epg/TV.xml.gz" tvg-shift="0" refresh="3600"
 #EXTVLCOPT:network-caching=1000
-# ELCANO-ORIGEN-V1-SHA256: c3e39dcd7bc1e0bd67f019321841629ba3a49e9394b9d3b5e5c3ef2f7f6978a8
+# ELCANO-ORIGEN-V1-SHA256: 6b340e9c2710512e53e7e3892d8c82464c776eaf5264cbca17f0dc44f94c09d5
 # ELCANO-ORIGEN-V1: IyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0=
 # ELCANO-ORIGEN-V1: IyBaT05BIEFVVE9NQVRJQ0E6IOKtkCBFTENBTk8gW03DgVhJTUEgQ0FMSURBRF0=
 # ELCANO-ORIGEN-V1: IyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0=
@@ -37,9 +37,9 @@
 # ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iREFaTiBCQUxPTkNFU1RPIDMgMTA4MFAgKioiIHR2Zy1sb2dvPSJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vZGF2aWRtdW1hL3BpY29uc19kb2JsZU0vbWFzdGVyL2ljb24vREFaTiUyMEJhbG9uY2VzdG8lMjAzLnBuZyIgdHZnLWlkPSJEQVpOIEJhbG9uY2VzdG8gMyIgZ3JvdXAtdGl0bGU9IuKtkCBFTENBTk8gW03DgVhJTUEgQ0FMSURBRF0iLERBWk4gQkFMT05DRVNUTyAzIDEwODBQICoq
 # ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9NGVjNmI5MGNlMWQ3YTcyNzdjYjc0NzcxMDA3OTMwOTYxNDVkYjU3Zg==
 # ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iREFaTiBCQUxPTkNFU1RPIDMgKiIgdHZnLWxvZ289Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9kYXZpZG11bWEvcGljb25zX2RvYmxlTS9tYXN0ZXIvaWNvbi9EQVpOJTIwQmFsb25jZXN0byUyMDMucG5nIiB0dmctaWQ9IkRBWk4gQmFsb25jZXN0byAzIiBncm91cC10aXRsZT0i4q2QIEVMQ0FOTyBbTcOBWElNQSBDQUxJREFEXSIsREFaTiBCQUxPTkNFU1RPIDMgKg==
-# ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9MDc2NjBkOWYyZTg5ZjI5YjYxY2RmNDgzMTBiMGMzYWU2ZTZiZTczNA==
-# ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iREFaTiBCQUxPTkNFU1RPIDMgKiIgdHZnLWxvZ289Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9kYXZpZG11bWEvcGljb25zX2RvYmxlTS9tYXN0ZXIvaWNvbi9EQVpOJTIwQmFsb25jZXN0byUyMDMucG5nIiB0dmctaWQ9IkRBWk4gQmFsb25jZXN0byAzIiBncm91cC10aXRsZT0i4q2QIEVMQ0FOTyBbTcOBWElNQSBDQUxJREFEXSIsREFaTiBCQUxPTkNFU1RPIDMgKg==
 # ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9YThlMGJlMjJmZTNkMGJkZDEwNzQ3ZmFlNGFkMjQwMjJjMWVmZDQ2YQ==
+# ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iREFaTiBCQUxPTkNFU1RPIDMgKiIgdHZnLWxvZ289Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9kYXZpZG11bWEvcGljb25zX2RvYmxlTS9tYXN0ZXIvaWNvbi9EQVpOJTIwQmFsb25jZXN0byUyMDMucG5nIiB0dmctaWQ9IkRBWk4gQmFsb25jZXN0byAzIiBncm91cC10aXRsZT0i4q2QIEVMQ0FOTyBbTcOBWElNQSBDQUxJREFEXSIsREFaTiBCQUxPTkNFU1RPIDMgKg==
+# ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9MDc2NjBkOWYyZTg5ZjI5YjYxY2RmNDgzMTBiMGMzYWU2ZTZiZTczNA==
 # ==========================================
 # ZONA PERSONAL: TUS CATEGORÍAS Y LISTAS
 # ==========================================
@@ -236,9 +236,9 @@ http://192.168.66.98:8080/ace/getstream?id=8706a7531516285f1379173ba9eb8776712d9
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="DAZN BALONCESTO 3 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%203.png" tvg-id="DAZN Baloncesto 3" group-title="🏀 BALONCESTO Y NBA",DAZN BALONCESTO 3 1080P **
 http://192.168.66.98:8080/ace/getstream?id=4ec6b90ce1d7a7277cb7477100793096145db57f
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="DAZN BALONCESTO 3 *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%203.png" tvg-id="DAZN Baloncesto 3" group-title="🏀 BALONCESTO Y NBA",DAZN BALONCESTO 3 *
-http://192.168.66.98:8080/ace/getstream?id=07660d9f2e89f29b61cdf48310b0c3ae6e6be734
-#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="DAZN BALONCESTO 3 *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%203.png" tvg-id="DAZN Baloncesto 3" group-title="🏀 BALONCESTO Y NBA",DAZN BALONCESTO 3 *
 http://192.168.66.98:8080/ace/getstream?id=a8e0be22fe3d0bdd10747fae4ad24022c1efd46a
+#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="DAZN BALONCESTO 3 *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%203.png" tvg-id="DAZN Baloncesto 3" group-title="🏀 BALONCESTO Y NBA",DAZN BALONCESTO 3 *
+http://192.168.66.98:8080/ace/getstream?id=07660d9f2e89f29b61cdf48310b0c3ae6e6be734
 #EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%203.png" group-title="🏀 BALONCESTO Y NBA",DAZN BALONCESTO 3
 http://192.168.66.98:8080/ace/getstream?id=fe48d555750682f9dd02430a33f8d74ec15e5ae6
 # ==========================================
@@ -256,7 +256,7 @@ http://192.168.66.98:8080/ace/getstream?id=6fa8e5288e9b91c926134362f7c01320f3eb7
 http://192.168.66.98:8080/ace/getstream?id=9a84a44833e4b8dc39a296584d4f587b7ae3163c
 #EXTINF:-1 tvg-id="Baby TV" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Baby%20TV.png" group-title="📺 TDT ESPAÑA",BABY TV
 http://192.168.66.98:8080/ace/getstream?id=d865b49d6ec5844e0bcf8e596ab90a7be8bb28fb
-# Ultima sincronizacion: 2026-12-24 16:01:50
+# Ultima sincronizacion: 2026-12-24 18:02:48
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
 http://192.168.66.98:8080/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
 #EXTINF:-1, FOX Sports 2 HD [US] --> SPORTTV
