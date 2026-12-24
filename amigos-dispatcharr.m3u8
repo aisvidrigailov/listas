@@ -1,13 +1,11 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_US_SPORTS1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz,https://www.tdtchannels.com/epg/TV.xml.gz" tvg-shift="0" refresh="3600"
 #EXTVLCOPT:network-caching=1000
-# ELCANO-ORIGEN-V1-SHA256: 2a41b684b2afb7659d73a1b2e22824b4e1816b73f862cd08b55f053709046bf8
+# ELCANO-ORIGEN-V1-SHA256: 77e8c4fc282cf48054e4b0e5ea5af38da9b99eee58f2e519cc2e2786d4429968
 # ELCANO-ORIGEN-V1: IyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0=
 # ELCANO-ORIGEN-V1: IyBaT05BIEFVVE9NQVRJQ0E6IOKtkCBFTENBTk8gW03DgVhJTUEgQ0FMSURBRF0=
 # ELCANO-ORIGEN-V1: IyA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0=
 # ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iU0tZIFNQT1JUUyBNQUlOIEVWRU5UIDEwODBQICoiIHR2Zy1sb2dvPSJodHRwczovL3NwbmcucG5nZmluZC5jb20vcG5ncy9zLzEwNC0xMDQyOTIxX2RldHJvaXQtbGlvbnMtdnMtbmV3LXlvcmstamV0cy1za3ktc3BvcnRzLnBuZyIgZ3JvdXAtdGl0bGU9IuKtkCBFTENBTk8gW03DgVhJTUEgQ0FMSURBRF0iLFNLWSBTUE9SVFMgTUFJTiBFVkVOVCAxMDgwUCAq
 # ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9NjU4ZmQ3ZGRhZmZiY2YyOTg1Y2QyNTAyOGMwZjc1NWU4ODU4M2MyMQ==
-# ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iU0tZIFNQT1JUUyBNQUlOIEVWRU5UICoiIHR2Zy1sb2dvPSJodHRwczovL3NwbmcucG5nZmluZC5jb20vcG5ncy9zLzEwNC0xMDQyOTIxX2RldHJvaXQtbGlvbnMtdnMtbmV3LXlvcmstamV0cy1za3ktc3BvcnRzLnBuZyIgZ3JvdXAtdGl0bGU9IuKtkCBFTENBTk8gW03DgVhJTUEgQ0FMSURBRF0iLFNLWSBTUE9SVFMgTUFJTiBFVkVOVCAq
-# ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9MDYyMDZkNDlkODdlY2M3YjQ1ZTliZmZmZjQ1NjJiYWQ1MTAxZmU0NQ==
 # ELCANO-ORIGEN-V1: I0VYVElORjotMSB0dmctbmFtZT0iVUsgU0tZIFNLWSBEQVJUUyAxMDgwUCAqIiB0dmctbG9nbz0iaHR0cHM6Ly94bGRhcnRzY29tcGFueS5jby51ay9jZG4vc2hvcC9maWxlcy9ybi1pbWFnZV9waWNrZXJfbGliX3RlbXBfMTExNzYxZjYtYTIyZS00YjcxLThhMjAtNjBhMzdhMzk2Y2FjLmpwZyIgZ3JvdXAtdGl0bGU9IuKtkCBFTENBTk8gW03DgVhJTUEgQ0FMSURBRF0iLFVLIFNLWSBTS1kgREFSVFMgMTA4MFAgKg==
 # ELCANO-ORIGEN-V1: aHR0cDovLzEyNy4wLjAuMTo2ODc4L2FjZS9nZXRzdHJlYW0/aWQ9ZmNmNmVlNDI3MjZiOGRhYTFkOWRlOTFhMzk5YWI4NDFiNzVlNWE3Mg==
 # ==========================================
@@ -18,10 +16,10 @@
 # ==========================================
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",⭐️ M+ LALIGA
 http://acestream-engine:8080/ace/getstream?id=31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",M+ LALIGA [SHICKAT]
-http://acestream-engine:8080/ace/getstream?id=0b5f802f2de6488b4023d0f05195486e19d81ed7
 #EXTINF:-1 tvg-id="M+ LaLiga HDR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20HDR.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",M+ LALIGA HDR (SOLO EVENTOS) [SHICKAT]
 http://acestream-engine:8080/ace/getstream?id=79c9dbec46dfa7de3acea6e5e05118e17dc0f065
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",M+ LALIGA [SHICKAT]
+http://acestream-engine:8080/ace/getstream?id=0b5f802f2de6488b4023d0f05195486e19d81ed7
 #EXTINF:-1 tvg-id="M+ LaLiga HDR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%20HDR.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",M+ LALIGA HDR
 http://acestream-engine:8080/ace/getstream?id=7108ad98920a87cc7dc857748e69a5d725890b98
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%202.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",⭐️ M+ LALIGA 2
@@ -55,10 +53,10 @@ http://acestream-engine:8080/ace/getstream?id=e8cd9088fee41413df360e4539c9e7184a
 http://acestream-engine:8080/ace/getstream?id=eb375b7b181c1a64f2e5d0c43cf4ade885d62925
 #EXTINF:-1 tvg-id="M+ Drama HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Drama.png" group-title="🎬 MOVISTAR PLUS, CINE Y SERIES",M+ DRAMA
 http://acestream-engine:8080/ace/getstream?id=fc469b1e22f9a75bf7079995876955b9b293ef7e
-#EXTINF:-1 elcano-nombre-original-v1="TSsgSElUUyBPUC4gMg==" tvg-id="M+ Hits HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Hits.png" group-title="🎬 MOVISTAR PLUS, CINE Y SERIES",M+ HITS
-http://acestream-engine:8080/ace/getstream?id=0bb012ac0e815b413831687a4a9b61777b3338f4
 #EXTINF:-1 tvg-id="M+ Hits HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Hits.png" group-title="🎬 MOVISTAR PLUS, CINE Y SERIES",M+ HITS
 http://acestream-engine:8080/ace/getstream?id=bb78482832c454dfbb932912d65726619f924873
+#EXTINF:-1 elcano-nombre-original-v1="TSsgSElUUyBPUC4gMg==" tvg-id="M+ Hits HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Hits.png" group-title="🎬 MOVISTAR PLUS, CINE Y SERIES",M+ HITS
+http://acestream-engine:8080/ace/getstream?id=0bb012ac0e815b413831687a4a9b61777b3338f4
 #EXTINF:-1 tvg-id="M+ Indie HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Indie.png" group-title="🎬 MOVISTAR PLUS, CINE Y SERIES",M+ INDIE
 http://acestream-engine:8080/ace/getstream?id=205cf36437bf4e0643398f62f212832d4b8e271f
 #EXTINF:-1 elcano-nombre-original-v1="TkFWSURBRCBQT1IgTSsgT1AuIDI=" tvg-id="M+ Navidad" tvg-name="M+ Navidad" tvg-logo="https://www.movistarplus.es/recorte/m-DP/canal/MNAVID.png" group-title="🎬 MOVISTAR PLUS, CINE Y SERIES",NAVIDAD POR M+
@@ -160,8 +158,6 @@ http://acestream-engine:8080/ace/getstream?id=86262568aa72b956b06ac67b1c310a3224
 http://acestream-engine:8080/ace/getstream?id=039fae21c9e7e5214d3d898cba80863e37e623ac
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="SKY SPORTS MAIN EVENT 1080P *" tvg-logo="https://spng.pngfind.com/pngs/s/104-1042921_detroit-lions-vs-new-york-jets-sky-sports.png" group-title="🎾 DEPORTES Y DAZN",SKY SPORTS MAIN EVENT 1080P *
 http://acestream-engine:8080/ace/getstream?id=658fd7ddaffbcf2985cd25028c0f755e88583c21
-#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="SKY SPORTS MAIN EVENT *" tvg-logo="https://spng.pngfind.com/pngs/s/104-1042921_detroit-lions-vs-new-york-jets-sky-sports.png" group-title="🎾 DEPORTES Y DAZN",SKY SPORTS MAIN EVENT *
-http://acestream-engine:8080/ace/getstream?id=06206d49d87ecc7b45e9bffff4562bad5101fe45
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="UK SKY SKY DARTS 1080P *" tvg-logo="https://xldartscompany.co.uk/cdn/shop/files/rn-image_picker_lib_temp_111761f6-a22e-4b71-8a20-60a37a396cac.jpg" group-title="🎾 DEPORTES Y DAZN",UK SKY SKY DARTS 1080P *
 http://acestream-engine:8080/ace/getstream?id=fcf6ee42726b8daa1d9de91a399ab841b75e5a72
 # ==========================================
@@ -196,7 +192,7 @@ http://acestream-engine:8080/ace/getstream?id=6fa8e5288e9b91c926134362f7c01320f3
 http://acestream-engine:8080/ace/getstream?id=9a84a44833e4b8dc39a296584d4f587b7ae3163c
 #EXTINF:-1 tvg-id="Baby TV" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Baby%20TV.png" group-title="📺 TDT ESPAÑA",BABY TV
 http://acestream-engine:8080/ace/getstream?id=d865b49d6ec5844e0bcf8e596ab90a7be8bb28fb
-# Ultima sincronizacion: 2026-12-24 09:32:06
+# Ultima sincronizacion: 2026-12-24 11:32:08
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
 http://acestream-engine:8080/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
 #EXTINF:-1, FOX Sports 2 HD [US] --> SPORTTV
