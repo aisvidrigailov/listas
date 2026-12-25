@@ -32,8 +32,6 @@ http://acestream-engine:8080/ace/getstream?id=bb2d66e9e35c23e2b0d5e5eec1c9b3ede4
 http://acestream-engine:8080/ace/getstream?id=8d1dc57716dc46438dd8d682238082634278bcbf
 #EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="EUROSPORT",Eurosport 1 1080p **
 http://acestream-engine:8080/ace/getstream?id=ec6fde2395a9f3a20fa5a5259da880050a445f2a
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p *
-http://acestream-engine:8080/ace/getstream?id=e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p *
 http://acestream-engine:8080/ace/getstream?id=d1a9a189464dcfe3db3677444e4992397d90dd91
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 1080p *
