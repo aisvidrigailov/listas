@@ -34,8 +34,6 @@ http://acestream-engine:8080/ace/getstream?id=9a7b56dbb2552601c57db8c7c5e31fd10a
 http://acestream-engine:8080/ace/getstream?id=bb2d66e9e35c23e2b0d5e5eec1c9b3ede4296bdc
 #EXTINF:-1 tvg-id="DAZN 3 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 3 1080p *
 http://acestream-engine:8080/ace/getstream?id=2f2454fb1f0c70807683d6c6dc28d766a4f1f2ea
-#EXTINF:-1 tvg-id="DAZN 4 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 4 1080p *
-http://acestream-engine:8080/ace/getstream?id=84d4a97e05e2bd5885eb9b0bc07aa95e8f4f079d
 #EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="EUROSPORT",Eurosport 1 1080p *
 http://acestream-engine:8080/ace/getstream?id=8d1dc57716dc46438dd8d682238082634278bcbf
 #EXTINF:-1 tvg-id="Eurosport 1 HD" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="EUROSPORT",Eurosport 1 1080p **
