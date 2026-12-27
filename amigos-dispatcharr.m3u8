@@ -176,6 +176,8 @@ http://acestream-engine:8080/ace/getstream?id=d1d9ec2361a6ac8edc0b2841866383768c
 http://acestream-engine:8080/ace/getstream?id=7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
 #EXTINF:-1 tvg-name="LOS OTROS EVENTOS" tvg-logo="https://i.ibb.co/p67t65fQ/IMG-0429.png" group-title="🎾 DEPORTES Y DAZN",LOS OTROS EVENTOS
 http://acestream-engine:8080/ace/getstream?id=af98c733ac41e4bbc7f0be03cfe372e540bdc641
+#EXTINF:-1 tvg-name="PREMIER LEAGUE" tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/qzPJRzc/IMG-1260.png" group-title="🎾 DEPORTES Y DAZN",PREMIER LEAGUE
+http://acestream-engine:8080/ace/getstream?id=814aa64ce377a9ff6b66e1e0c78aeab764065ba7
 #EXTINF:-1 tvg-id="M+ Deportes HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes.png" group-title="🎾 DEPORTES Y DAZN",M+ DEPORTES
 http://acestream-engine:8080/ace/getstream?id=af393f93814d03160d48d2730759593b7bea5b47
 #EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Deportes%202.png" group-title="🎾 DEPORTES Y DAZN",⭐️ M+ DEPORTES 2
@@ -223,6 +225,10 @@ http://acestream-engine:8080/ace/getstream?id=0d3b8b72a2f977a96a12844f37f77813c1
 http://acestream-engine:8080/ace/getstream?id=885d3c1e640faf0fd76d52e59b85ce9408014b73
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto.png" group-title="🏀 BALONCESTO Y NBA",DAZN BALONCESTO 1080P
 http://acestream-engine:8080/ace/getstream?id=9c081f3fa177232d4eb6e53ed3b5b41c58146549
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto.png" group-title="🏀 BALONCESTO Y NBA",DAZN BALONCESTO 1
+http://acestream-engine:8080/ace/getstream?id=a0d5be039ed15c6212adc34c9258f3139efa22bb
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto.png" group-title="🏀 BALONCESTO Y NBA",DAZN BALONCESTO 1
+http://acestream-engine:8080/ace/getstream?id=aa9dff1aa53ad31d892559bd594c8d89aaadc8ba
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="DAZN BALONCESTO 2 1080P **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%202.png" tvg-id="DAZN Baloncesto 2" group-title="🏀 BALONCESTO Y NBA",DAZN BALONCESTO 2 1080P **
 http://acestream-engine:8080/ace/getstream?id=e02c30c1dc3d5f95efd87042c563227e7340a981
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20Baloncesto%202.png" group-title="🏀 BALONCESTO Y NBA",DAZN BALONCESTO 2
@@ -256,7 +262,7 @@ http://acestream-engine:8080/ace/getstream?id=f657aa9fff2f097864256ff03c38b00620
 http://acestream-engine:8080/ace/getstream?id=68910a2b808f9b56e61f13775eff07c4fb448aa8
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE **" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE **
 http://acestream-engine:8080/ace/getstream?id=8fd6284178a3dd5bd21a71a9f4df35b72642b2ce
-# Ultima sincronizacion: 2026-12-27 12:02:00
+# Ultima sincronizacion: 2026-12-27 14:55:42
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
 http://acestream-engine:8080/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
 #EXTINF:-1, FOX Sports 2 HD [US] --> SPORTTV
