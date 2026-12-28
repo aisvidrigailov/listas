@@ -60,10 +60,10 @@ http://192.168.66.98:8080/ace/getstream?id=b8eb9c9868d487402569bba2d97a8af113d03
 http://192.168.66.98:8080/ace/getstream?id=e600ebda205b2c651f36ce4646c3a6d784c712b7
 #EXTINF:-1 tvg-name="M+ LALIGA 4 **" tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20LaLiga%204.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",M+ LALIGA 4 **
 http://192.168.66.98:8080/ace/getstream?id=7fb2b63c9fe47472f88a7f510a21944f4bdf3ee1
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",DAZN LALIGA
+http://192.168.66.98:8080/ace/getstream?id=dda5d2cace9bc4cb0918e62bc50d657d4a10496a
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",DAZN LALIGA [SHICKAT]
 http://192.168.66.98:8080/ace/getstream?id=3097d7e7ff0fe414711ee067a841168b6f5671cb
-#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20LaLiga.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",DAZN LALIGA
-http://192.168.66.98:8080/ace/getstream?id=d9992d423e568060f88382d0f385ccce7d00bb2a
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion.png" group-title="⚽ LIGA, SEGUNDA Y RFEF",LALIGA TV HYPERMOTION [SHICKAT]
 http://192.168.66.98:8080/ace/getstream?id=135c420f704d717b8913b2a66b2722fd6b2c127c
 # ==========================================
@@ -126,10 +126,10 @@ http://192.168.66.98:8080/ace/getstream?id=b331dcd389eaf6d4af356245cc0a02a3c478d
 # ==========================================
 # CARPETA: 🏆 CHAMPIONS
 # ==========================================
-#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="🏆 CHAMPIONS",M+ LIGA DE CAMPEONES [SHICKAT]
-http://192.168.66.98:8080/ace/getstream?id=29244ad44da06fb203df1545a7a80f91d4d7c8f1
 #EXTINF:-1 elcano-nombre-original-v1="TSsgTElHQSBERSBDQU1QRU9ORVMgMTA4MFAgT1AuIDI=" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="🏆 CHAMPIONS",M+ LIGA DE CAMPEONES 1080P
 http://192.168.66.98:8080/ace/getstream?id=a04015db1c03bf7b0f58702fb253da3c3f375f65
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="🏆 CHAMPIONS",M+ LIGA DE CAMPEONES [SHICKAT]
+http://192.168.66.98:8080/ace/getstream?id=29244ad44da06fb203df1545a7a80f91d4d7c8f1
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="🏆 CHAMPIONS",M+ LIGA DE CAMPEONES
 http://192.168.66.98:8080/ace/getstream?id=e880ab7163b092526a6c85c578d04a5a66658b9e
 #EXTINF:-1 elcano-nombre-original-v1="TSsgTElHQSBERSBDQU1QRU9ORVMgT1AuIDQ=" tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="🏆 CHAMPIONS",M+ LIGA DE CAMPEONES
@@ -160,12 +160,12 @@ http://192.168.66.98:8080/ace/getstream?id=2a05a020dfe97aaa0665bb7551022868b2a88
 # ==========================================
 # CARPETA: 🎾 DEPORTES Y DAZN
 # ==========================================
-#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="DAZN 1 1080P *" tvg-id="DAZN 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%201.png" group-title="🎾 DEPORTES Y DAZN",DAZN 1 1080P *
-http://192.168.66.98:8080/ace/getstream?id=a2a16e1c30c4e84ae4e32b301f2b0520d27f3c2a
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="DAZN 1 *" tvg-id="DAZN 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%201.png" group-title="🎾 DEPORTES Y DAZN",DAZN 1 *
 http://192.168.66.98:8080/ace/getstream?id=c0937096c6fed5b4b85bc25d1f1349b1c82295ed
 #EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%201.png" group-title="🎾 DEPORTES Y DAZN",⭐️ DAZN 1
 http://192.168.66.98:8080/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="DAZN 1 1080P *" tvg-id="DAZN 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%201.png" group-title="🎾 DEPORTES Y DAZN",DAZN 1 1080P *
+http://192.168.66.98:8080/ace/getstream?id=a2a16e1c30c4e84ae4e32b301f2b0520d27f3c2a
 #EXTINF:-1 tvg-id="DAZN 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%202.png" group-title="🎾 DEPORTES Y DAZN",⭐️ DAZN 2
 http://192.168.66.98:8080/ace/getstream?id=b0eabe0fdd02fdd165896236765a9b753a2ff516
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="DAZN 3 1080P **" tvg-id="DAZN 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%203.png" group-title="🎾 DEPORTES Y DAZN",DAZN 3 1080P **
@@ -196,6 +196,8 @@ http://192.168.66.98:8080/ace/getstream?id=d1a9a189464dcfe3db3677444e4992397d90d
 http://192.168.66.98:8080/ace/getstream?id=f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Tennis%20Channel.png" tvg-id="Tennis Channel" group-title="🎾 DEPORTES Y DAZN",TENNIS CHANNEL 1080P
 http://192.168.66.98:8080/ace/getstream?id=039fae21c9e7e5214d3d898cba80863e37e623ac
+#EXTINF:-1 tvg-id="Replay" tvg-name="Replay" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Replay.png" group-title="🎾 DEPORTES Y DAZN",REPLAY
+http://192.168.66.98:8080/ace/getstream?id=6605130035de561a705c8e68bf3b765922f9637b
 #EXTINF:-1 epg-evento-provisional="1" tvg-id="Eurosport.1.es" tvg-name="LOS OTROS EVENTOS" tvg-logo="https://i.ibb.co/p67t65fQ/IMG-0429.png" group-title="🎾 DEPORTES Y DAZN",LOS OTROS EVENTOS
 http://192.168.66.98:8080/ace/getstream?id=af98c733ac41e4bbc7f0be03cfe372e540bdc641
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="EUROSPORT 1 1080P *" tvg-id="Eurosport 1 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%201.png" group-title="🎾 DEPORTES Y DAZN",EUROSPORT 1 1080P *
@@ -252,11 +254,11 @@ http://192.168.66.98:8080/ace/getstream?id=6fa8e5288e9b91c926134362f7c01320f3eb7
 http://192.168.66.98:8080/ace/getstream?id=7707d15c118931476263fe5e0c2431afa27afe6f
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE 1080P **" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE 1080P **
 http://192.168.66.98:8080/ace/getstream?id=f657aa9fff2f097864256ff03c38b00620f56a6b
-#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE *" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE *
-http://192.168.66.98:8080/ace/getstream?id=68910a2b808f9b56e61f13775eff07c4fb448aa8
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE **" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE **
 http://192.168.66.98:8080/ace/getstream?id=8fd6284178a3dd5bd21a71a9f4df35b72642b2ce
-# Ultima sincronizacion: 2026-12-28 03:35:15
+#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE *" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE *
+http://192.168.66.98:8080/ace/getstream?id=68910a2b808f9b56e61f13775eff07c4fb448aa8
+# Ultima sincronizacion: 2026-12-28 05:23:56
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
 http://192.168.66.98:8080/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
 #EXTINF:-1, FOX Sports 2 HD [US] --> SPORTTV
