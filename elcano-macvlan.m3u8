@@ -17,8 +17,6 @@
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p *
 http://192.168.66.98:8080/ace/getstream?id=22943e7a224103e65392c36866f1a82376c81345
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
-http://192.168.66.98:8080/ace/getstream?id=4018e52a863fd3156e78dc20df71e216cb6f247e
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
 http://192.168.66.98:8080/ace/getstream?id=0d3b8b72a2f977a96a12844f37f77813c156b89c
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 1080p **
 http://192.168.66.98:8080/ace/getstream?id=2acb4ae850f2726370bd35aaa376af3c07842ae7
@@ -28,8 +26,6 @@ http://192.168.66.98:8080/ace/getstream?id=a8e0be22fe3d0bdd10747fae4ad24022c1efd
 http://192.168.66.98:8080/ace/getstream?id=4ec6b90ce1d7a7277cb7477100793096145db57f
 #EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 1080p **
 http://192.168.66.98:8080/ace/getstream?id=a94780e02fef9c9ff0db08ddb58106a6a663437c
-#EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 2 1080p *
-http://192.168.66.98:8080/ace/getstream?id=e3569d58b643d0d5ce833ceba8394fa0bfa6733e
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p *
 http://192.168.66.98:8080/ace/getstream?id=d3ef29903f8ec9e5c8b8d20243646be19f233089
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p **
@@ -55,9 +51,9 @@ http://192.168.66.98:8080/ace/getstream?id=ec6fde2395a9f3a20fa5a5259da880050a445
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 720p *
 http://192.168.66.98:8080/ace/getstream?id=a5bbd8af72ff9469d040f4b9df19ac7111fd79c2
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 720p **
-http://192.168.66.98:8080/ace/getstream?id=072e56a63c23448aceb980d7fdf50250b2d4a8ad
-#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 720p **
 http://192.168.66.98:8080/ace/getstream?id=c2b3572570598170ba450afb6991d41e5020ef97
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 720p **
+http://192.168.66.98:8080/ace/getstream?id=072e56a63c23448aceb980d7fdf50250b2d4a8ad
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 1080p **
 http://192.168.66.98:8080/ace/getstream?id=4cc8ccf9c52b0247a9f0d6ad9f135f21ea7e7209
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 720p *
@@ -65,21 +61,21 @@ http://192.168.66.98:8080/ace/getstream?id=4c071bf20bde92e9bcf8a02dd9d98fa1cd1c4
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 720p **
 http://192.168.66.98:8080/ace/getstream?id=cf80a17b71e3d6d9e0a2359c12f0fa5bab7318ea
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p *
-http://192.168.66.98:8080/ace/getstream?id=3bfecb2b7552ad6956bf9f2e489d7dbb58f149af
-#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p *
 http://192.168.66.98:8080/ace/getstream?id=5c260f8730a8b13341e7d60dc142c21971da4ded
-#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
-http://192.168.66.98:8080/ace/getstream?id=aaf934097ba98636cfde806809fb6114f23064c2
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p *
+http://192.168.66.98:8080/ace/getstream?id=3bfecb2b7552ad6956bf9f2e489d7dbb58f149af
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
 http://192.168.66.98:8080/ace/getstream?id=0cc28fbf4bd87001b7c232f0623d8d505a2ab20c
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
+http://192.168.66.98:8080/ace/getstream?id=aaf934097ba98636cfde806809fb6114f23064c2
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
 http://192.168.66.98:8080/ace/getstream?id=e32a05ca97a448a99c7082458a1d44db62e83159
 #EXTINF:-1 tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-2-es.png" group-title="LA LIGA",DAZN LaLiga 2 720p **
 http://192.168.66.98:8080/ace/getstream?id=b8c98547f69c38b81533fbe495398709500bd958
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p *
-http://192.168.66.98:8080/ace/getstream?id=b91951d96a8365cb27a6820f40987a381d409497
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p *
 http://192.168.66.98:8080/ace/getstream?id=2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p *
+http://192.168.66.98:8080/ace/getstream?id=b91951d96a8365cb27a6820f40987a381d409497
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p *
 http://192.168.66.98:8080/ace/getstream?id=4d5be4a9ac0640abdaae6055e95733c7b21b799b
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
@@ -127,11 +123,11 @@ http://192.168.66.98:8080/ace/getstream?id=0ae015395aa6eda8b9fadd2b32fb0336dc93b
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p *
 http://192.168.66.98:8080/ace/getstream?id=e210a09b4709e09b93ad7ace4543ae71248da448
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
-http://192.168.66.98:8080/ace/getstream?id=cb87a944bed624d2686be2a714a23770352c7482
+http://192.168.66.98:8080/ace/getstream?id=04fba960cad236ae3d66f8b7c6f8beac3435f692
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
 http://192.168.66.98:8080/ace/getstream?id=6fced97d546a25f8ed39da9295b47ff36281f2b6
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
-http://192.168.66.98:8080/ace/getstream?id=04fba960cad236ae3d66f8b7c6f8beac3435f692
+http://192.168.66.98:8080/ace/getstream?id=cb87a944bed624d2686be2a714a23770352c7482
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
 http://192.168.66.98:8080/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
 #EXTINF:-1, FOX Sports 2 HD [US] --> SPORTTV
