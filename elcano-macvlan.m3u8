@@ -59,9 +59,9 @@ http://192.168.66.98:8080/ace/getstream?id=b728f9b88b69c1893b070b3659d4901254ef3
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p *
 http://192.168.66.98:8080/ace/getstream?id=305030812977897bc979f25d2a08d715efe8067d
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
-http://192.168.66.98:8080/ace/getstream?id=db88826085afb8f61172654ef103e00986929af1
-#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
 http://192.168.66.98:8080/ace/getstream?id=5b2a5ede1ace7f0cec7a50bbb19981856ec4964b
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
+http://192.168.66.98:8080/ace/getstream?id=db88826085afb8f61172654ef103e00986929af1
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p *
 http://192.168.66.98:8080/ace/getstream?id=55d02b3940db68dd135a7b1a054b509ef3858d2c
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p *
@@ -105,9 +105,9 @@ http://192.168.66.98:8080/ace/getstream?id=88d2b8da7d59d8aea61ba87c11ad2db4c3c97
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 720p **
 http://192.168.66.98:8080/ace/getstream?id=38415399e4942eb770e2a666d43d30c5f2056279
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
-http://192.168.66.98:8080/ace/getstream?id=17a9a4296258cb93e73e9d895799ee1c40aa0f4c
-#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
 http://192.168.66.98:8080/ace/getstream?id=4f917e58df235d7ba80f5e863bfa0bfd0a64975c
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
+http://192.168.66.98:8080/ace/getstream?id=17a9a4296258cb93e73e9d895799ee1c40aa0f4c
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
 http://192.168.66.98:8080/ace/getstream?id=add2300817c704d3e316833994e045633b33eb6f
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
