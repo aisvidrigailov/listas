@@ -250,15 +250,15 @@ http://acestream-engine:8080/ace/getstream?id=9083f6411d8c6f41546d01f8fbeefb812e
 http://acestream-engine:8080/ace/getstream?id=89d11458b0c935e8d017a2bef7d08db1c24b26ec
 #EXTINF:-1 tvg-id="La Sexta HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%20Sexta.png" group-title="📺 TDT ESPAÑA",LA SEXTA
 http://acestream-engine:8080/ace/getstream?id=6fa8e5288e9b91c926134362f7c01320f3eb7ecf
-#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE 1080P *" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE 1080P *
-http://acestream-engine:8080/ace/getstream?id=7707d15c118931476263fe5e0c2431afa27afe6f
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE 1080P **" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE 1080P **
 http://acestream-engine:8080/ace/getstream?id=f657aa9fff2f097864256ff03c38b00620f56a6b
+#EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE 1080P *" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE 1080P *
+http://acestream-engine:8080/ace/getstream?id=7707d15c118931476263fe5e0c2431afa27afe6f
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE **" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE **
 http://acestream-engine:8080/ace/getstream?id=8fd6284178a3dd5bd21a71a9f4df35b72642b2ce
 #EXTINF:-1 elcano-gestion="auto-v1" tvg-name="TELEDEPORTE *" tvg-id="Teledeporte" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Teledeporte.png" group-title="📺 TDT ESPAÑA",TELEDEPORTE *
 http://acestream-engine:8080/ace/getstream?id=68910a2b808f9b56e61f13775eff07c4fb448aa8
-# Ultima sincronizacion: 2026-12-28 05:23:56
+# Ultima sincronizacion: 2026-12-28 07:29:48
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
 http://acestream-engine:8080/ace/getstream?id=c9c062941fbecb16ce29437f346ea7177d720898
 #EXTINF:-1, FOX Sports 2 HD [US] --> SPORTTV
