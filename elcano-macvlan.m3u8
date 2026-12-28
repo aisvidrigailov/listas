@@ -50,8 +50,6 @@ http://192.168.66.98:8080/ace/getstream?id=f771ad1e4b5fdc454d8748692903e069aa312
 http://192.168.66.98:8080/ace/getstream?id=8215a5239601bc5a2687e07fa70970ddb54bd2ce
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 720p **
 http://192.168.66.98:8080/ace/getstream?id=02301875dcbc232bb616ae2354146779296c0a5e
-#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 720p **
-http://192.168.66.98:8080/ace/getstream?id=1c0f4f88ea6fb3b163c1d26202c31d26ed5d310e
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 1080p **
 http://192.168.66.98:8080/ace/getstream?id=a437c5c401d6d76f7527f67faba0b26a5a8031f2
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 720p *
@@ -107,9 +105,9 @@ http://192.168.66.98:8080/ace/getstream?id=88d2b8da7d59d8aea61ba87c11ad2db4c3c97
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 720p **
 http://192.168.66.98:8080/ace/getstream?id=38415399e4942eb770e2a666d43d30c5f2056279
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
-http://192.168.66.98:8080/ace/getstream?id=add2300817c704d3e316833994e045633b33eb6f
-#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
 http://192.168.66.98:8080/ace/getstream?id=17a9a4296258cb93e73e9d895799ee1c40aa0f4c
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
+http://192.168.66.98:8080/ace/getstream?id=add2300817c704d3e316833994e045633b33eb6f
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
 http://192.168.66.98:8080/ace/getstream?id=4f917e58df235d7ba80f5e863bfa0bfd0a64975c
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
