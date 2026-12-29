@@ -26,8 +26,6 @@ http://acestream-engine:8080/ace/getstream?id=3484a8e34b537369be31cf353106616bc5
 http://acestream-engine:8080/ace/getstream?id=32c0dc396f2fd6e9e5ce5b40dd7b8fba9033cccf
 #EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 3 1080p **
 http://acestream-engine:8080/ace/getstream?id=5243c12cf5b52287be5b1e95625f41bca63b4880
-#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 720p **
-http://acestream-engine:8080/ace/getstream?id=db18ae0e736a797ecde1332ed19bf27d801fe88c
 #EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 1080p **
 http://acestream-engine:8080/ace/getstream?id=8c3fd465543db33f5c4e2f722d82c7688c71cf0e
 #EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 1080p **
@@ -43,9 +41,9 @@ http://acestream-engine:8080/ace/getstream?id=3af2d9484bbcc374a034701daab1004618
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p **
 http://acestream-engine:8080/ace/getstream?id=46aa961e50f6a4c6234e8ce984c9b5648d869703
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 4 1080p *
-http://acestream-engine:8080/ace/getstream?id=7a88bd1a41098b48f23ca176a11c9eda0a02e8ce
-#EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 4 1080p *
 http://acestream-engine:8080/ace/getstream?id=8fcfbf6d42c412fb6220277a30b500189fb6bfa2
+#EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 4 1080p *
+http://acestream-engine:8080/ace/getstream?id=7a88bd1a41098b48f23ca176a11c9eda0a02e8ce
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 4 1080p **
 http://acestream-engine:8080/ace/getstream?id=91a461d60cb96490ef6267a7ce4e13a8b28c75af
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 5 1080p *
@@ -87,9 +85,9 @@ http://acestream-engine:8080/ace/getstream?id=55d02b3940db68dd135a7b1a054b509ef3
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p *
 http://acestream-engine:8080/ace/getstream?id=1e1e7dbb0bef4d470f81f748cee7bfbd1a09c8ce
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-http://acestream-engine:8080/ace/getstream?id=b8db6df917cadb103ae94482ebd50ca4fe089ceb
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
 http://acestream-engine:8080/ace/getstream?id=ddd884f86c37903653289331408e3d7dd0651ebc
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
+http://acestream-engine:8080/ace/getstream?id=b8db6df917cadb103ae94482ebd50ca4fe089ceb
 #EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="LA LIGA",M+ LaLiga 4 720p **
 http://acestream-engine:8080/ace/getstream?id=0f8bcaa894b356af3668185c53c2f51b7c17d61f
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-5-por-movistar-plus-es.png" group-title="LA LIGA",M+ LALIGA 5 1080p **
@@ -148,8 +146,6 @@ http://acestream-engine:8080/ace/getstream?id=0fb548d25f79ba6e107ad34605272ab275
 http://acestream-engine:8080/ace/getstream?id=8a82bd04204e55a3f2b3257b8ff2727fb0ca941f
 #EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 1080p **
 http://acestream-engine:8080/ace/getstream?id=07ea7bea31a583195ddd86e39723566cc7ef31b3
-#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p **
-http://acestream-engine:8080/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1951065414118539266/9Go2oZlV_400x400.jpg" group-title="TENNIS",Sky Sport Tennis 1080p **
 http://acestream-engine:8080/ace/getstream?id=350764fda2ed9d96f065845e710369c84c2f9c47
 #EXTINF:-1, FOX Sports 1 HD [US] --> SPORTTV
