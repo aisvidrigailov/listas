@@ -98,16 +98,12 @@ http://192.168.66.98:8080/ace/getstream?id=5ff2b3e747cab7934d96df3f60e9170359613
 http://192.168.66.98:8080/ace/getstream?id=10004a01b4ea9b0b8e83638108599c2c37ec649d
 #EXTINF:-1 tvg-id="M+ Deportes HD" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="MOVISTAR DEPORTES",M+ Deportes 720p *
 http://192.168.66.98:8080/ace/getstream?id=1437bdf7c96d94598416fa86700706b0e2a12653
-#EXTINF:-1 tvg-id="M+ Deportes HD" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="MOVISTAR DEPORTES",M+ Deportes 720p **
-http://192.168.66.98:8080/ace/getstream?id=ca4c740884a8ef8d1ddd4bc798cabdc4e0f7bb93
 #EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-logo="https://i.ibb.co/q95fBKV/deportes2.png" group-title="MOVISTAR DEPORTES",M+ Deportes 2 720p **
 http://192.168.66.98:8080/ace/getstream?id=b270594dac0252780d2836a2ead7898c15034925
 #EXTINF:-1 tvg-id="M+ Deportes 3" tvg-logo="https://i.ibb.co/jDg5qWD/deportes3.png" group-title="MOVISTAR DEPORTES",M+ Deportes 3 720p **
 http://192.168.66.98:8080/ace/getstream?id=4f3f216005ea405b9be7feed6f3c7c0efae4aa9b
 #EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="MOVISTAR DEPORTES",M+ Golf 720p *
 http://192.168.66.98:8080/ace/getstream?id=8a2d2c4cf52d37e2cb652794b095ff67b655791b
-#EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="MOVISTAR DEPORTES",M+ Golf 1080p **
-http://192.168.66.98:8080/ace/getstream?id=af797f78e6cd44e30d51144115e5acd77c010f66
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p *
 http://192.168.66.98:8080/ace/getstream?id=1c5268027b75c59b8df4bebd4cc66ea2355086ed
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p **
@@ -142,8 +138,6 @@ http://192.168.66.98:8080/ace/getstream?id=011804dc66327ac8a55a3bc85257d73598dab
 http://192.168.66.98:8080/ace/getstream?id=20bbf0dd620518a3b8582d1ad5c73efb25cf4c6e
 #EXTINF:-1 tvg-id="DE | Rally TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTExzu7xibD1sz89l8PlnxvB8oUMOOhDLKywQ&s" group-title="DEPORTES",RALLY TV **
 http://192.168.66.98:8080/ace/getstream?id=c2741ac6ffc9182b8e305d74230ccffc6ea05645
-#EXTINF:-1 tvg-id="Real Madrid TV" tvg-logo="https://cdn.sincroguia.tv/uploads/channels/xlogo-real-madrid-tv-158.jpg.pagespeed.ic.MN53oqBu9E.jpg" group-title="DEPORTES",Real Madrid TV 1080p *
-http://192.168.66.98:8080/ace/getstream?id=4278196d7c6acc2d74c5b2abad55473e7c6af72d
 #EXTINF:-1 tvg-id="Real Madrid TV" tvg-logo="https://cdn.sincroguia.tv/uploads/channels/xlogo-real-madrid-tv-158.jpg.pagespeed.ic.MN53oqBu9E.jpg" group-title="DEPORTES",Real Madrid TV 1080p **
 http://192.168.66.98:8080/ace/getstream?id=0e3b179c360a7bcb87653ecc361dc5c91de71c44
 #EXTINF:-1 tvg-logo="https://spng.pngfind.com/pngs/s/104-1042921_detroit-lions-vs-new-york-jets-sky-sports.png" group-title="DEPORTES",SKY SPORTS MAIN EVENT 1080p *
@@ -172,8 +166,6 @@ http://192.168.66.98:8080/ace/getstream?id=85c6f544f6519a929cbb7602b7e86c39a4d95
 http://192.168.66.98:8080/ace/getstream?id=05180538b687c8105a47f0c74ff8dc7b4a8b291d
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1951065414118539266/9Go2oZlV_400x400.jpg" group-title="TENNIS",Sky Sport Tennis 1080p *
 http://192.168.66.98:8080/ace/getstream?id=8be10be7cc99e8da2c32625ea6958c0e2735dbd7
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1951065414118539266/9Go2oZlV_400x400.jpg" group-title="TENNIS",Sky Sport Tennis 1080p **
-http://192.168.66.98:8080/ace/getstream?id=e2d58d52ba7e7f4449d9e2c9738dba57e52329ac
 #EXTINF:-1 tvg-logo="https://www.sportsvideo.org/wp-content/uploads/2016/01/tennis-channel-logo-e1518530950839.jpg" group-title="TENNIS",Tennis Channel 1080p *
 http://192.168.66.98:8080/ace/getstream?id=8b4c8d497c9f7890a7639114ce9f8fe8fabe16fd
 #EXTINF:-1 tvg-logo="https://www.sportsvideo.org/wp-content/uploads/2016/01/tennis-channel-logo-e1518530950839.jpg" group-title="TENNIS",Tennis Channel 1080p *
