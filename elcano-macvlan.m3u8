@@ -24,8 +24,6 @@ http://192.168.66.98:8080/ace/getstream?id=256a5344311ffe6b422d9b37eb0f3c72e2d8a
 http://192.168.66.98:8080/ace/getstream?id=b1d2600898cef21005f52c7bd918f2f9ec4b1e14
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 4 1080p *
 http://192.168.66.98:8080/ace/getstream?id=70bc746882e684d6db74c24b9b2672c8aab471d8
-#EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 4 1080p *
-http://192.168.66.98:8080/ace/getstream?id=b90f8b0e63cc34ffb58281351051d8b94e4432b0
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 5 1080p *
 http://192.168.66.98:8080/ace/getstream?id=ba9f34238f68ab42bef2098f0a8f0d5fec4994e5
 #EXTINF:-1 tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 5 1080p **
