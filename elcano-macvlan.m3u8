@@ -66,8 +66,6 @@ http://192.168.66.98:8080/ace/getstream?id=249d1232183e723e026f7ec51023c5822256e
 http://192.168.66.98:8080/ace/getstream?id=dbc7248acd28774541173f6ed30cbd51d13e08be
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
 http://192.168.66.98:8080/ace/getstream?id=fa65d52c0a29174f2035507a30f94dd41c567419
-#EXTINF:-1 tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-2-es.png" group-title="LA LIGA",DAZN LaLiga 2 720p **
-http://192.168.66.98:8080/ace/getstream?id=15689d0fcb3fa8f39738b8dfb75920b6bddfaa05
 #EXTINF:-1 tvg-id="DAZN LaLiga 2 HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-2-es.png" group-title="LA LIGA",DAZN LaLiga 2 1080p *
 http://192.168.66.98:8080/ace/getstream?id=d0d124e4974dca075154ccaf94e26b6be01b98ae
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p *
